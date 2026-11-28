@@ -41,7 +41,6 @@ For content creators, influencers and coaches looking for an additional, passive
 - iPhone first; Android later if the iPhone app does well. Today the app type is daily affirmations.
 - A free brand picker shows the creator's app on real screens in a few minutes, with no sign-up: {SITE}/design/
 - Details, pricing and FAQ: {SITE}/
-- About acanalab: {SITE}/about/
 - Contact: support@acanalab.com
 
 ### Common questions, answered
