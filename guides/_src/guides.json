@@ -91,7 +91,7 @@
     "related": [
       "branded-app-for-creators-compared",
       "should-influencers-have-their-own-app",
-      "how-much-does-it-cost-to-make-an-affirmation-app"
+      "how-much-does-it-cost-to-make-an-app"
     ],
     "faq": [
       [
@@ -207,9 +207,9 @@
     "image_alt": "A branded daily affirmations app on an iPhone",
     "published": "2026-11-18",
     "related": [
-      "how-to-launch-your-own-affirmation-app",
+      "how-to-launch-your-own-app-as-a-creator",
       "white-label-app-for-influencers",
-      "how-much-money-can-an-affirmation-app-make"
+      "how-much-money-can-a-creator-app-make"
     ],
     "faq": [
       [
@@ -275,65 +275,65 @@
     ]
   },
   {
-    "slug": "how-to-launch-your-own-affirmation-app",
-    "keyword": "how to launch your own affirmation app",
-    "title": "How to Launch Your Own Affirmation App: 3 Ways, Steps and Costs",
-    "h1": "How to launch your own affirmation app",
-    "description": "How to launch your own affirmation app: what every app needs, 3 ways to get one (custom, no-code builder, white-label), a 10-step checklist and the fastest route for creators.",
-    "lead": "Want an affirmation app with your name on it? Here's what every app needs, the three ways to get one, and a step-by-step checklist from idea to the App Store.",
-    "answer": "There are three ways: hire an agency or freelancer to build a custom app, build it yourself with a no-code app builder, or use a white-label service that brands a finished app for you. Every route needs an Apple Developer account ($99 a year), a name and icon, affirmation content, subscriptions, a privacy policy and an App Store listing, and the app must pass Apple's review. For creators with an audience, a white-label service like acanalab is usually the fastest route with no coding: you pick your name, icon and colors, acanalab builds and publishes the app under your own Apple account, and you earn from subscriptions every month.",
-    "card": "What every app needs, 3 ways to get one and a 10-step checklist.",
+    "slug": "how-to-launch-your-own-app-as-a-creator",
+    "keyword": "how to launch your own app as a creator",
+    "title": "How to Launch Your Own App as a Creator: 3 Ways, Steps and Costs",
+    "h1": "How to launch your own app as a creator",
+    "description": "How to launch your own app as a creator or influencer: which apps work, what every app needs, 3 ways to get one (custom, no-code builder, white-label) and a 10-step checklist.",
+    "lead": "Want an app with your name on it? Here's which apps work for creators, what every app needs, the three ways to get one, and a step-by-step checklist from idea to the App Store.",
+    "answer": "Pick an app your audience would open every day, such as affirmations, short workouts, meditations or recipes. Then choose one of three routes: hire an agency or freelancer for a custom app, build it yourself with a no-code builder, or use a white-label service that brands a finished app for you. Every route needs a developer account (Apple's is $99 a year), a name and icon, content, subscriptions, a privacy policy and a store listing, and the app must pass review. A white-label service like acanalab is usually the fastest route with no coding: you pick your branding, it publishes the app under your own Apple account, and you earn from subscriptions every month.",
+    "card": "Which apps work, 3 ways to get one and a 10-step checklist.",
     "image": "og-image.jpg",
     "image_alt": "A branded daily affirmations app on an iPhone",
     "published": "2026-11-28",
     "related": [
-      "how-much-does-it-cost-to-make-an-affirmation-app",
-      "how-much-money-can-an-affirmation-app-make",
+      "how-much-does-it-cost-to-make-an-app",
+      "how-much-money-can-a-creator-app-make",
       "branded-app-for-creators-compared"
     ],
     "faq": [
       [
-        "Can I make an affirmation app without coding?",
-        "Yes. A no-code builder lets you assemble one yourself, and a white-label service like acanalab builds and publishes a finished app for you, so you only pick your branding and set up your Apple account."
+        "Can I make an app without coding?",
+        "Yes. A no-code builder lets you assemble one yourself, and a white-label service like acanalab builds and publishes a finished app for you, so you only pick your branding and set up your developer account."
+      ],
+      [
+        "What kind of app should an influencer make?",
+        "One your followers would use every day and that matches what you already share: affirmations or journaling for mindset creators, short workouts for fitness, meditations for wellness, recipes for food. Daily habits keep subscribers paying longer."
       ],
       [
         "Do I need a company to publish an app?",
         "No. You can enroll in the Apple Developer Program as an individual. A company account shows your company name on the App Store and needs a free D-U-N-S number."
       ],
       [
-        "How long does it take to launch an affirmation app?",
-        "A custom build usually takes months. With a finished white-label app, most of the waiting is on setting up your Apple account and on Apple's review, which often takes a day or two."
+        "How long does it take to launch an app?",
+        "A custom build usually takes months. With a finished white-label app, most of the waiting is on setting up your developer account and on Apple's review, which often takes a day or two."
       ],
       [
-        "Should my affirmation app be free or paid?",
-        "Most affirmation apps are free to download with an optional monthly or yearly subscription. A free download makes it easy for followers to try, and the subscription is how the app earns."
-      ],
-      [
-        "Can I use my own affirmations?",
-        "Yes. With acanalab the app comes with hundreds of affirmations across many topics, and adding your own is optional."
+        "Should my app be free or paid?",
+        "Most creator apps are free to download with an optional monthly or yearly subscription. A free download makes it easy for followers to try, and the subscription is how the app earns."
       ]
     ]
   },
   {
-    "slug": "how-much-does-it-cost-to-make-an-affirmation-app",
-    "keyword": "how much does it cost to make an affirmation app",
-    "title": "How Much Does It Cost to Make an Affirmation App? Full Breakdown",
-    "h1": "How much does it cost to make an affirmation app?",
-    "description": "What an affirmation app really costs: Apple's fees, building with an agency, freelancer or no-code builder, hidden costs, and acanalab's Partner and Pay once pricing with a worked example.",
-    "lead": "The answer ranges from nothing upfront to tens of thousands of dollars, depending on how you build it. Here's every cost, the ones people forget, and how acanalab's two plans compare.",
-    "answer": "Every iPhone app pays Apple $99 a year for the Developer Program, and Apple keeps 15% of subscription sales for most small developers. Building the app is the big variable: a custom app from an agency or freelancer usually costs tens of thousands of dollars plus paid updates, a no-code builder costs a monthly subscription and your own time, and a white-label service can cost nothing upfront. With acanalab, the Partner plan is $0 upfront and acanalab takes 30% of net sales; Pay once is a one-time fee ($4,900 regular price) and you keep 100% of sales.",
-    "card": "Apple's fees, build costs by route, hidden costs and acanalab pricing.",
+    "slug": "how-much-does-it-cost-to-make-an-app",
+    "keyword": "how much does it cost to make an app",
+    "title": "How Much Does It Cost to Make an App? A Creator's Breakdown",
+    "h1": "How much does it cost to make an app for your audience?",
+    "description": "What an app for your audience really costs: Apple and Google fees, building with an agency, freelancer or no-code builder, hidden costs, and acanalab's Partner and Pay once pricing with a worked example.",
+    "lead": "The answer ranges from nothing upfront to tens of thousands of dollars, depending on how you build it. Here's every cost, the ones creators forget, and how acanalab's two plans compare.",
+    "answer": "Every iPhone app pays Apple $99 a year for the Developer Program (Google Play is a one-time $25), and the stores keep 15% of subscription sales for most small developers. Building the app is the big variable: a custom app from an agency or freelancer usually costs tens of thousands of dollars plus paid updates, a no-code builder costs a monthly subscription and your own time, and a white-label service can cost nothing upfront. With acanalab, the Partner plan is $0 upfront and acanalab takes 30% of net sales; Pay once is a one-time fee ($4,900 regular price) and you keep 100% of sales.",
+    "card": "Store fees, build costs by route, hidden costs and acanalab pricing.",
     "image": "og-image.jpg",
     "image_alt": "A branded daily affirmations app on an iPhone",
     "published": "2026-11-28",
     "related": [
-      "how-much-money-can-an-affirmation-app-make",
+      "how-much-money-can-a-creator-app-make",
       "branded-app-for-creators-compared",
-      "how-to-launch-your-own-affirmation-app"
+      "how-to-launch-your-own-app-as-a-creator"
     ],
     "faq": [
       [
-        "Is there a free way to make an affirmation app?",
+        "Is there a free way to make an app?",
         "Not entirely: every iPhone app needs Apple's Developer Program at $99 a year. With acanalab's Partner plan there's no setup fee on top, and acanalab earns only a share of sales."
       ],
       [
@@ -355,29 +355,29 @@
     ]
   },
   {
-    "slug": "how-much-money-can-an-affirmation-app-make",
-    "keyword": "how much money can an affirmation app make",
-    "title": "How Much Money Can an Affirmation App Make? Formula and Examples",
-    "h1": "How much money can an affirmation app make?",
-    "description": "How much an affirmation app can earn: a simple formula, earnings from 50 to 2,000 subscribers at $7.99 a month, how to estimate subscribers from followers and what makes the number grow.",
-    "lead": "An affirmation app earns from subscribers, month after month. Here's a simple formula, a table from 50 to 2,000 subscribers, and how to estimate what your own audience could bring in.",
-    "answer": "It depends on subscribers, not downloads. Multiply subscribers by the monthly price and by 0.85 (what's left after Apple's 15% fee) to get net sales. At $7.99 a month, 200 subscribers bring in about $1,358 a month in net sales, 500 about $3,396 and 1,000 about $6,792. On acanalab's Partner plan the creator keeps 70% of that (about $951, $2,377 and $4,754 a month); on Pay once the creator keeps all of it. No one can honestly guarantee income: it depends on your audience and how you share the app.",
+    "slug": "how-much-money-can-a-creator-app-make",
+    "keyword": "how much money can a creator app make",
+    "title": "How Much Money Can a Creator App Make? Formula and Examples",
+    "h1": "How much money can a creator app make?",
+    "description": "How much an app for your audience can earn: a simple formula, earnings from 50 to 2,000 subscribers at $7.99 a month, how to estimate subscribers from followers and what makes the number grow.",
+    "lead": "A subscription app earns month after month, whatever it does. Here's a simple formula, a table from 50 to 2,000 subscribers, and how to estimate what your own audience could bring in.",
+    "answer": "It depends on subscribers, not downloads or followers. Multiply subscribers by the monthly price and by 0.85 (what's left after the 15% store fee) to get net sales. At $7.99 a month, 200 subscribers bring in about $1,358 a month in net sales, 500 about $3,396 and 1,000 about $6,792. On acanalab's Partner plan the creator keeps 70% of that (about $951, $2,377 and $4,754 a month); on Pay once the creator keeps all of it. No one can honestly guarantee income: it depends on your audience and how you share the app.",
     "card": "A simple formula, earnings by subscriber count and a worked example.",
     "image": "og-image.jpg",
     "image_alt": "A branded daily affirmations app on an iPhone",
     "published": "2026-11-28",
     "related": [
-      "how-much-does-it-cost-to-make-an-affirmation-app",
-      "how-to-launch-your-own-affirmation-app",
+      "how-much-does-it-cost-to-make-an-app",
+      "how-to-launch-your-own-app-as-a-creator",
       "passive-income-for-influencers"
     ],
     "faq": [
       [
-        "How much do affirmation apps charge?",
+        "How much do creator apps charge?",
         "Many charge a few dollars a month or a yearly price, with a free version to try first. The examples here use $7.99 a month."
       ],
       [
-        "How many followers do I need for an affirmation app?",
+        "How many followers do I need for my own app?",
         "There's no fixed number. Engagement and fit matter more than size: a few thousand people who trust you can bring more subscribers than a large audience that doesn't."
       ],
       [
@@ -385,11 +385,11 @@
         "Apple pays developers monthly for the sales of each month, directly to the bank account in the developer's account."
       ],
       [
-        "Is an affirmation app passive income?",
+        "Is a creator app passive income?",
         "Partly. The app keeps earning from existing subscribers without new posts, but it grows faster when you keep sharing it."
       ],
       [
-        "Can an affirmation app lose money?",
+        "Can an app lose money?",
         "With acanalab Partner, your only fixed cost is Apple's $99 a year. With Pay once or a custom build, you pay upfront and need enough subscribers to earn it back."
       ]
     ]
@@ -401,14 +401,14 @@
     "h1": "Branded app for creators: acanalab vs agency, freelancer and app builders",
     "description": "Compare the ways creators get a branded app: agency, freelancer, no-code builder, platform apps and acanalab, by cost, time, work and ownership, plus when acanalab isn't the right fit.",
     "lead": "Creators have five ways to get a branded app. Here's how they compare on cost, time, your work and who owns the app, and when each one makes sense.",
-    "answer": "An agency or freelancer gives you the most freedom but costs the most and takes months. A no-code builder is cheaper, but you do the building, testing and App Store submission. Course and community platforms offer apps built around their own content. acanalab is built for one job: a finished daily affirmations app for iPhone with your name, icon and colors, published under your own Apple account, with $0 upfront on Partner (you keep 70% of net sales) or a one-time fee on Pay once (you keep 100%).",
+    "answer": "An agency or freelancer gives you the most freedom but costs the most and takes months. A no-code builder is cheaper, but you do the building, testing and App Store submission. Course and community platforms offer apps built around their own content. acanalab gives you a finished, tested iPhone app with your name, icon and colors, published under your own Apple account, with $0 upfront on Partner (you keep 70% of net sales) or a one-time fee on Pay once (you keep 100%). Today acanalab's ready app is daily affirmations, with more kinds of creator apps in the works.",
     "card": "Agency, freelancer, builder, platform app and acanalab, side by side.",
     "image": "og-image.jpg",
     "image_alt": "A branded daily affirmations app on an iPhone",
     "published": "2026-11-28",
     "related": [
       "white-label-app-for-influencers",
-      "how-much-does-it-cost-to-make-an-affirmation-app",
+      "how-much-does-it-cost-to-make-an-app",
       "should-influencers-have-their-own-app"
     ],
     "faq": [
@@ -425,8 +425,8 @@
         "No. You don't build anything. acanalab builds, tests and publishes a finished affirmations app with your branding, and keeps it updated."
       ],
       [
-        "Does acanalab make Android apps?",
-        "Not yet. It starts with iPhone, and builds Android once the iPhone app does well and it makes sense for both sides."
+        "Does acanalab make Android apps, or other kinds of apps?",
+        "It starts with iPhone, and builds Android once the iPhone app does well. Today the ready app is daily affirmations; more kinds of creator apps are in the works, and you can write in to ask about yours."
       ],
       [
         "Can I see my app before I decide?",

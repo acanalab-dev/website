@@ -17,14 +17,14 @@ e = html.escape
 URL = f"{SITE}/about/"
 UPDATED = "2026-11-28"
 
-TITLE = "About acanalab: Branded Affirmation Apps for Creators"
-DESCRIPTION = ("acanalab is a small European studio that builds fully branded daily affirmations iPhone apps for "
-               "creators and influencers, published under the creator's own Apple account. How it works, pricing and who it's for.")
-ANSWER = ("acanalab is a small European app studio. It builds a finished daily affirmations app for iPhone with a creator's "
-          "name, icon and colors, and publishes it under the creator's own Apple Developer account, so the app, the listing "
+TITLE = "About acanalab: Branded Apps for Creators and Influencers"
+DESCRIPTION = ("acanalab is a small European studio that builds fully branded iPhone apps for creators and influencers, "
+               "published under the creator's own Apple account, starting with daily affirmations. How it works, pricing and who it's for.")
+ANSWER = ("acanalab is a small European app studio that gives creators and influencers their own branded app. It builds a "
+          "finished iPhone app, today a daily affirmations app, with the creator's name, icon and colors, and publishes it under the creator's own Apple Developer account, so the app, the listing "
           "and the subscribers belong to the creator. There's no technical work for the creator. On the Partner plan there's "
           "no setup fee and the creator keeps 70% of net subscription sales; on Pay once the creator pays a one-time fee and "
-          "keeps 100%. acanalab also publishes its own iPhone apps, Daily Affirmations and HoneyNest.")
+          "keeps 100%. More kinds of creator apps are in the works. acanalab also publishes its own iPhone apps, Daily Affirmations and HoneyNest.")
 
 FAQ = [
     ("What is acanalab?", ANSWER),
@@ -40,7 +40,7 @@ FAQ = [
 
 BODY = f"""
 <h2 id="what">What acanalab does</h2>
-<p>acanalab gives creators and influencers their own daily affirmations app for iPhone. We build it with your name, icon and colors, publish it on the App Store under your own Apple Developer account, and keep it updated. Your followers get a daily dose of encouragement from you, right on their phones, and you earn from subscriptions every month.</p>
+<p>acanalab gives creators and influencers their own branded app for iPhone, starting with a daily affirmations app, with more kinds of apps in the works. We build it with your name, icon and colors, publish it on the App Store under your own Apple Developer account, and keep it updated. Your followers get a daily dose of encouragement from you, right on their phones, and you earn from subscriptions every month.</p>
 <ul>
 <li><b>What's in the app:</b> hundreds of affirmations across many topics, a fresh one every day, streaks and gentle reminders, Home Screen and Lock Screen widgets, favorites, shareable cards, calm card styles and a short private reflection on favorites written on the iPhone.</li>
 <li><b>Ownership:</b> your Apple account, your listing, your reviews and your subscribers. Apple pays you directly.</li>
@@ -58,7 +58,7 @@ BODY = f"""
 <tr><td>Updates</td><td>Free while our share averages $250 a month or more</td><td>Fixes free for 12 months, new features quoted</td></tr>
 </tbody>
 </table>
-<p>Your only other cost is Apple's $99 a year. Current offers are on the <a href="/#pricing">homepage</a>. For the full breakdown, see <a href="/guides/how-much-does-it-cost-to-make-an-affirmation-app/">what an affirmation app costs</a> and <a href="/guides/how-much-money-can-an-affirmation-app-make/">how much it can earn</a>.</p>
+<p>Your only other cost is Apple's $99 a year. Current offers are on the <a href="/#pricing">homepage</a>. For the full breakdown, see <a href="/guides/how-much-does-it-cost-to-make-an-app/">what an app costs</a> and <a href="/guides/how-much-money-can-a-creator-app-make/">how much it can earn</a>.</p>
 
 <h2 id="who">Who it's for</h2>
 <p>Creators, influencers and coaches whose audience already comes to them for encouragement: wellness, mindset, self-care, faith, fitness and lifestyle. It isn't a good fit if you need Android at launch, want a different kind of app, or don't have an audience yet. See <a href="/guides/branded-app-for-creators-compared/">how acanalab compares with agencies, freelancers and app builders</a>.</p>
@@ -94,7 +94,7 @@ def main():
 <article>
 <p class="crumbs"><a href="/">{e(app.name)}</a> › About</p>
 <h1>What is acanalab?</h1>
-<p class="lead">A small European studio that builds calm, privacy-friendly iPhone apps, and gives creators their own branded affirmations app.</p>
+<p class="lead">A small European studio that builds calm, privacy-friendly iPhone apps, and gives creators their own branded app.</p>
 <p class="meta">Updated {UPDATED}</p>
 <div class="answer"><b>Short answer</b><p>{e(ANSWER)}</p></div>
 {BODY.strip()}

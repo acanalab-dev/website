@@ -89,6 +89,14 @@ APPS = [
     },
 ]
 
+# Old guide addresses that moved: old path -> new path. Each old path gets a small page that
+# sends visitors (and search engines) on to the new one. Kept out of the sitemap.
+REDIRECTS = {
+    "/guides/how-to-launch-your-own-affirmation-app/": "/guides/how-to-launch-your-own-app-as-a-creator/",
+    "/guides/how-much-does-it-cost-to-make-an-affirmation-app/": "/guides/how-much-does-it-cost-to-make-an-app/",
+    "/guides/how-much-money-can-an-affirmation-app-make/": "/guides/how-much-money-can-a-creator-app-make/",
+}
+
 e = html.escape
 
 
@@ -316,6 +324,26 @@ def build_sitemap(apps):
     return len(urls)
 
 
+def build_redirects():
+    for old, new in REDIRECTS.items():
+        url = SITE + new
+        out = ROOT / old.strip("/") / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="{url}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={new}">
+</head>
+<body><p>This page moved to <a href="{new}">{url}</a>.</p></body>
+</html>
+""")
+    return len(REDIRECTS)
+
+
 def main(selected):
     apps = [App(c) for c in APPS]
     unknown = set(selected) - {a.folder for a in apps}
@@ -325,6 +353,7 @@ def main(selected):
         if not selected or app.folder in selected:
             print(f"{app.name}: built {app.build()} guides and hub")
     print(f"sitemap.xml ({build_sitemap(apps)} URLs, all apps) and robots.txt")
+    print(f"{build_redirects()} redirects for moved guides")
     subprocess.run([sys.executable, str(Path(__file__).with_name("build_about.py"))], check=True)
     print("about/index.html")
     # Keep the AI summary (llms.txt) in step with the guide lists.
