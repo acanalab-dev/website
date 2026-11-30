@@ -389,6 +389,7 @@
   "app_text": "HoneyNest gives your money talks real numbers to look at: you both log shared expenses from your own iPhones and note who paid. It shows each partner's total, percentage and the difference, with Home, Lifestyle and Personal kept apart, and on supported iPhones it can give a short on-device read on your spending. It's free; Premium adds your complete expense history.",
   "published": "2026-10-29",
   "related": [
+   "who-pays-on-dates",
    "monthly-money-check-in-for-couples",
    "saving-for-a-goal-as-a-couple",
    "budgeting-for-newlyweds",
@@ -818,6 +819,7 @@
   "app_text": "HoneyNest shows who paid each shared cost, each partner's total, percentage and the difference for the period you pick, so you can see at a glance how close you are to the split you agreed. Its split setting is 50/50, so if you split by income, compare the percentages it shows with your agreed shares yourself. You both add costs from your own iPhones. It's free; Premium adds your complete expense history.",
   "published": "2026-11-10",
   "related": [
+   "who-pays-on-dates",
    "splitting-costs-during-parental-leave",
    "proportional-bill-splitting-by-income",
    "joint-vs-separate-bank-accounts-for-couples",
@@ -1027,6 +1029,7 @@
   "app_text": "HoneyNest has expense types for gifts and celebrations, so holiday costs are easy to spot. Either of you logs a cost from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference for the period you pick, so the January settle-up takes one look. Keep gifts for each other in your Personal tab. It splits shared costs 50/50. It's free; Premium adds your complete expense history.",
   "published": "2026-11-15",
   "related": [
+   "who-pays-on-dates",
    "splitting-costs-on-a-couples-trip",
    "how-to-settle-up-who-owes-what",
    "saving-for-a-goal-as-a-couple"
@@ -1212,6 +1215,47 @@
    [
     "What's the biggest new cost after a baby?",
     "For many couples it's childcare once a parent returns to work, so it helps to plan for it early."
+   ]
+  ],
+  "image_size": [
+   600,
+   1298
+  ]
+ },
+ {
+  "slug": "who-pays-on-dates",
+  "ct": "who-pays-dates",
+  "keyword": "who pays on dates",
+  "title": "Who Pays on Dates? Fair Ways for Couples to Split Date Costs",
+  "h1": "Who pays on dates? Fair ways to split date costs",
+  "description": "Who pays on dates as a couple: compare splitting each bill, taking turns, a shared date fund and splitting by income, with a worked example and tips to agree on it.",
+  "lead": "Who pays on dates is easy to leave unsaid. Here's how couples compare splitting each bill, taking turns, a shared date fund and splitting by income, with a worked example and a short plan to agree on it.",
+  "card": "Split each bill, take turns, or use a shared date fund.",
+  "image": "img/04-add.jpg",
+  "image_alt": "HoneyNest adding a shared expense",
+  "app_text": "HoneyNest has a Lifestyle category for date nights, dining out, cinema and concerts, kept apart from your home costs. Either of you logs a date from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference, so you can see whether taking turns really evens out. Personal expenses stay private to you, which suits treats. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
+  "published": "2026-11-30",
+  "related": [
+   "splitting-costs-when-one-partner-earns-much-more",
+   "how-to-talk-about-money-with-your-partner",
+   "splitting-holiday-and-gift-costs-as-a-couple"
+  ],
+  "faq": [
+   [
+    "Who should pay on dates in a relationship?",
+    "There's no single rule. Many couples split each bill, take turns, or use a shared date fund. What matters is that you both agree and both feel fine about it."
+   ],
+   [
+    "Is taking turns paying for dates fair?",
+    "It can be, but dates cost different amounts, so the totals can drift apart. Checking a month of dates now and then shows whether it really evens out."
+   ],
+   [
+    "How do we split dates when one of us earns more?",
+    "Some couples split by income, so each pays the same share of what they earn. Others agree an everyday level and the partner who wants something pricier pays the extra."
+   ],
+   [
+    "What is a date fund?",
+    "A shared pot you both pay into each month, by an agreed amount, so dates come out of it and nobody has to decide who pays at the table."
    ]
   ],
   "image_size": [
