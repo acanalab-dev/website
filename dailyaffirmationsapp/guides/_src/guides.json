@@ -392,9 +392,9 @@
     "app_text": "Motivation, Growth and Abundance are free categories in Daily Affirmations, and Career and Purpose are part of Premium. A fresh set arrives every day, your streak shows how consistent you've been, and a widget keeps your favorite in sight while you work.",
     "published": "2026-10-29",
     "related": [
+      "affirmations-for-motivation",
       "money-affirmations",
-      "abundance-affirmations",
-      "affirmations-for-work"
+      "abundance-affirmations"
     ],
     "faq": [
       [
@@ -432,9 +432,9 @@
     "app_text": "Daily Affirmations puts a fresh affirmation on your Home Screen and Lock Screen with widgets, so a short, kind sentence is there every time you pick up your phone. Self Love, Confidence, Peace and Motivation are all free categories, and you can save your favorites to come back to.",
     "published": "2026-10-30",
     "related": [
+      "affirmations-for-motivation",
       "do-affirmations-work",
-      "how-to-write-affirmations",
-      "morning-affirmations"
+      "how-to-write-affirmations"
     ],
     "faq": [
       [
@@ -674,9 +674,9 @@
     "app_text": "Daily Affirmations gives you a fresh set every morning, one gentle reminder at the time you choose and a streak that shows the habit forming. It's free with no time limit, and Premium adds Home Screen and Lock Screen widgets so an affirmation is there without opening anything.",
     "published": "2026-11-16",
     "related": [
+      "affirmations-for-motivation",
       "morning-affirmations",
-      "how-to-write-affirmations",
-      "do-affirmations-work"
+      "how-to-write-affirmations"
     ],
     "faq": [
       [
@@ -818,6 +818,47 @@
       [
         "Are there affirmations for the mental load?",
         "Yes. Phrases like \"I don't have to hold everything by myself\" and \"My needs belong on the list too\" help, especially when paired with handing a task to someone else."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-motivation",
+    "ct": "motivation",
+    "keyword": "affirmations for motivation",
+    "title": "Affirmations for Motivation: 50 Phrases to Get You Started",
+    "h1": "Affirmations for motivation: 50 phrases to get you started",
+    "description": "50 affirmations for motivation: for getting started, low-energy days, workouts, long goals and feeling stuck, plus the 5-minute rule and how to find your why.",
+    "lead": "Motivation rarely shows up before you start. It usually follows the first small step. These 50 affirmations for motivation help you take that step, whether you're procrastinating, low on energy, heading to a workout or chasing a long goal.",
+    "card": "50 phrases for getting started, low-energy days, workouts and long goals.",
+    "image": "img/v2-04-reminder.jpg",
+    "image_alt": "A gentle daily reminder from Daily Affirmations",
+    "app_text": "Motivation is a free category in Daily Affirmations, with a fresh set every morning, a streak to keep you going and one gentle reminder at the time you choose. Premium adds Focus and Career, up to 30 affirmations a day, and Home Screen widgets.",
+    "published": "2026-11-30",
+    "related": [
+      "affirmations-for-success",
+      "how-to-make-affirmations-a-habit",
+      "morning-affirmations"
+    ],
+    "faq": [
+      [
+        "What is a good affirmation for motivation?",
+        "Something you can act on right away, like \"I don't need to feel ready to begin\" or \"Five minutes is enough to get going\". Short, action-focused phrases work best at the moment you need to start."
+      ],
+      [
+        "Do affirmations help with motivation?",
+        "They can help you take the first step, which is often all it takes. Motivation usually grows after you start, so an affirmation that gets you moving does most of the work."
+      ],
+      [
+        "How do I stay motivated when I have no energy?",
+        "Do a smaller version of your plan and count it as a win. Phrases like \"Some effort today is better than none\" help. If low energy lasts for weeks, talk to a doctor."
+      ],
+      [
+        "When should I say motivation affirmations?",
+        "Right before the task: with your shoes on, your laptop open or your timer set. Pairing the affirmation with the same cue each day turns it into a starting signal."
+      ],
+      [
+        "What's the difference between motivation and discipline?",
+        "Motivation is a feeling that comes and goes. Discipline is the routine you keep regardless. Affirmations support both by giving you a reason and a cue to start."
       ]
     ]
   }
