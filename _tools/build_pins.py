@@ -134,7 +134,7 @@ def pins_for(g, index):
 
 def render(pins):
     OUT.mkdir(exist_ok=True)
-    jobs = [dict(p, out=str(OUT / f"{p['id']}.jpg"), **({"bg": card_theme(p["id"])} if p["kind"] == "quote" else {}))
+    jobs = [dict(p, out=str(OUT / f"{p['id']}.jpg"), **({"bg": p.get("bg") or card_theme(p["id"])} if p["kind"] == "quote" else {}))
             for p in pins]
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(jobs, f)
@@ -249,6 +249,9 @@ def refresh_pins(guides, state, n):
              for i, g in enumerate(guides) if g["slug"] in GUIDES and g["slug"] in last]
     cands.sort(key=lambda c: (c[0], c[1]))
     kinds = ["quote", "list", "quote"]
+    # Every quote already pinned (any guide), so a new quote isn't a reworded twin of an old one.
+    seen = [p["text"] for p in state if p.get("text")] + [p["pin_title"].rsplit(" | ", 1)[0]
+            for p in state if p["kind"] == "quote" and not p.get("text") and " | " in p.get("pin_title", "")]
     out, boards = [], set()
     for _, count_pins, i, g in cands:
         if len(out) >= n:
@@ -280,7 +283,7 @@ def refresh_pins(guides, state, n):
                  "description": (f"{head} to save: {' '.join(listed[:3])} Read all {count} in the free guide.")[:500],
                  "link": link}
         else:
-            rest = [t for t in items if t not in used and 22 <= len(t) <= 62]
+            rest = [t for t in items if t not in used and 22 <= len(t) <= 62 and not near_dup(t, seen)]
             if not rest:
                 continue
             pid, k = next_id(slug, "quote", taken)
@@ -292,8 +295,22 @@ def refresh_pins(guides, state, n):
                  "link": link}
         taken.add(p["id"])
         boards.add(board)
+        if kind == "quote":
+            seen.append(p["text"])
+            # No two quote pins of one run on the same background.
+            bgs = [q["bg"]["id"] for q in out if q.get("bg")]
+            start = CARD_THEMES.index(card_theme(p["id"]))
+            p["bg"] = next(CARD_THEMES[(start + j) % len(CARD_THEMES)] for j in range(len(CARD_THEMES))
+                           if CARD_THEMES[(start + j) % len(CARD_THEMES)]["id"] not in bgs)
         out.append(p)
     return out
+
+
+def near_dup(text, others):
+    """True when text shares most of its words with an earlier quote (e.g. a reworded twin)."""
+    words = lambda t: set(re.findall(r"[a-z']+", t.lower()))
+    a = words(text)
+    return any(len(a & b) / len(a | b) >= 0.6 for b in map(words, others) if a | b)
 
 
 def main():
