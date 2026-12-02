@@ -79,5 +79,17 @@
       "related: should-influencers, passive-income",
       "/guides/ (hub)"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "keyword": "subscription income for creators",
+    "slug": "subscription-income-for-creators",
+    "source": "backlog",
+    "note": "GSC: only homepage rows (9 impressions)",
+    "links_from": [
+      "/guides/revenue-streams-for-creators/ (monthly income section)",
+      "related: revenue-streams, how-much-money, passive-income",
+      "/guides/ (hub)"
+    ]
   }
 ]
