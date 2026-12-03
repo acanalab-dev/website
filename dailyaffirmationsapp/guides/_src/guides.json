@@ -12,9 +12,9 @@
     "app_text": "Daily Affirmations gives you a fresh set every day, a gentle reminder at the time you pick, and a widget so today's affirmation is the first thing you see when you unlock your phone.",
     "published": "2026-10-21",
     "related": [
+      "affirmations-for-new-beginnings",
       "how-to-make-affirmations-a-habit",
-      "short-positive-affirmations",
-      "affirmations-for-work"
+      "short-positive-affirmations"
     ],
     "faq": [
       [
@@ -352,9 +352,9 @@
     "app_text": "Self Love, Peace and Fresh Start are free categories in Daily Affirmations, and Resilience is part of Premium. A fresh set arrives every day, so you always have a kind sentence ready. Save the ones that help as favorites to come back to on harder days.",
     "published": "2026-10-28",
     "related": [
+      "affirmations-for-new-beginnings",
       "affirmations-for-depression",
-      "affirmations-for-relationships",
-      "self-love-affirmations"
+      "affirmations-for-relationships"
     ],
     "faq": [
       [
@@ -835,9 +835,9 @@
     "app_text": "Motivation is a free category in Daily Affirmations, with a fresh set every morning, a streak to keep you going and one gentle reminder at the time you choose. Premium adds Focus and Career, up to 30 affirmations a day, and Home Screen widgets.",
     "published": "2026-11-30",
     "related": [
+      "affirmations-for-new-beginnings",
       "affirmations-for-success",
-      "how-to-make-affirmations-a-habit",
-      "morning-affirmations"
+      "how-to-make-affirmations-a-habit"
     ],
     "faq": [
       [
@@ -859,6 +859,47 @@
       [
         "What's the difference between motivation and discipline?",
         "Motivation is a feeling that comes and goes. Discipline is the routine you keep regardless. Affirmations support both by giving you a reason and a cue to start."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-new-beginnings",
+    "ct": "new-beginnings",
+    "keyword": "affirmations for new beginnings",
+    "title": "Affirmations for New Beginnings: 50 Phrases for a Fresh Start",
+    "h1": "Affirmations for new beginnings: 50 phrases for a fresh start",
+    "description": "50 affirmations for new beginnings: for any fresh start, a new year, a new job, a new home and starting over after an ending, plus a 10-minute ritual for a new chapter.",
+    "lead": "New beginnings bring hope and nerves at the same time, whether you chose them or not. These 50 affirmations for new beginnings cover a new year, a new job, a new home and starting over after an ending, plus a simple ritual to mark a new chapter.",
+    "card": "50 phrases for a new year, a new job, a new home and starting over.",
+    "image": "img/v2-01-you-got-this.jpg",
+    "image_alt": "A \"You got this\" affirmation card in Daily Affirmations",
+    "app_text": "Fresh Start is a free category in Daily Affirmations, along with Growth and Motivation, with a fresh set every morning. Premium adds Resilience and Purpose, up to 30 affirmations a day, and widgets that keep one hopeful sentence on your Home Screen.",
+    "published": "2026-12-03",
+    "related": [
+      "affirmations-for-healing",
+      "affirmations-for-motivation",
+      "morning-affirmations"
+    ],
+    "faq": [
+      [
+        "What is a good affirmation for a new beginning?",
+        "Something that holds both hope and honesty, like \"I don't need the whole map to take the first step\" or \"I'm allowed to feel unsettled while I settle in\". Choose one that feels true right now."
+      ],
+      [
+        "How do affirmations help with change?",
+        "They remind you that you've adapted before and that starting small still counts. That can make the nerves around change feel more manageable and help you take the next step."
+      ],
+      [
+        "Are there affirmations for the new year?",
+        "Yes. Try \"This year, I choose progress over perfection\" or \"Small changes this year will add up to big ones\". Many people pick one affirmation as their theme for the whole year instead of a list of resolutions."
+      ],
+      [
+        "What can I say to myself when starting over after a loss?",
+        "Gentle phrases like \"I'm allowed to grieve and hope at the same time\" and \"I've started over before, and I can do it again\" acknowledge the loss while turning toward what's next."
+      ],
+      [
+        "How long does it take for a new beginning to feel normal?",
+        "It varies, but many changes take a few months to feel familiar. Feeling unsettled at first is normal and doesn't mean you made the wrong choice."
       ]
     ]
   }
