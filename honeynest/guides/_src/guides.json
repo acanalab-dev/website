@@ -610,6 +610,7 @@
   "app_text": "HoneyNest doesn't track savings goals, but it helps you find the room for one: you both log shared expenses, see where the money goes by Home, Lifestyle and Personal, and see each partner's share. Knowing your real monthly spending makes it easier to choose a goal amount you can keep up. It's free; Premium adds your complete expense history.",
   "published": "2026-11-03",
   "related": [
+   "splitting-costs-in-a-long-distance-relationship",
    "couples-emergency-fund",
    "splitting-costs-on-a-couples-trip",
    "budgeting-for-newlyweds",
@@ -653,6 +654,7 @@
   "app_text": "HoneyNest makes trip costs easy to log: add each shared cost in Lifestyle from either of your iPhones and note who paid. It shows each partner's total, percentage and the difference for the period you pick, so settling up at home takes one look. Enter amounts in your home currency, since HoneyNest's currency symbol is for display and doesn't convert. It's free; Premium adds your complete expense history.",
   "published": "2026-11-04",
   "related": [
+   "splitting-costs-in-a-long-distance-relationship",
    "splitting-holiday-and-gift-costs-as-a-couple",
    "how-to-settle-up-who-owes-what",
    "saving-for-a-goal-as-a-couple",
@@ -1236,6 +1238,7 @@
   "app_text": "HoneyNest has a Lifestyle category for date nights, dining out, cinema and concerts, kept apart from your home costs. Either of you logs a date from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference, so you can see whether taking turns really evens out. Personal expenses stay private to you, which suits treats. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
   "published": "2026-11-30",
   "related": [
+   "splitting-costs-in-a-long-distance-relationship",
    "splitting-costs-when-one-partner-earns-much-more",
    "how-to-talk-about-money-with-your-partner",
    "splitting-holiday-and-gift-costs-as-a-couple"
@@ -1256,6 +1259,47 @@
    [
     "What is a date fund?",
     "A shared pot you both pay into each month, by an agreed amount, so dates come out of it and nobody has to decide who pays at the table."
+   ]
+  ],
+  "image_size": [
+   600,
+   1298
+  ]
+ },
+ {
+  "slug": "splitting-costs-in-a-long-distance-relationship",
+  "ct": "long-distance-costs",
+  "keyword": "splitting costs in a long-distance relationship",
+  "title": "Splitting Costs in a Long-Distance Relationship: A Fair Plan",
+  "h1": "Splitting costs in a long-distance relationship",
+  "description": "How couples can split costs in a long-distance relationship: list travel and visit costs, compare paying your own travel with pooling, and plan for closing the distance, with an example.",
+  "lead": "Train tickets, flights and visits add up fast when you live apart. Here's how to list your long-distance costs, choose a fair split, and plan for closing the distance, with a worked example.",
+  "card": "Travel, visits and saving to close the distance.",
+  "image": "img/05-track.jpg",
+  "image_alt": "HoneyNest tracking who paid for shared expenses",
+  "app_text": "HoneyNest syncs between your two iPhones through iCloud, so you can each log tickets and visit costs wherever you are. It records who paid and shows each partner's total, percentage and the difference, which makes the monthly settle-up quick. Trips, dinners and outings fit its Lifestyle tab, and recurring costs like a phone plan come back each month for you to approve, edit or skip. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
+  "published": "2026-12-03",
+  "related": [
+   "who-pays-on-dates",
+   "splitting-costs-on-a-couples-trip",
+   "saving-for-a-goal-as-a-couple"
+  ],
+  "faq": [
+   [
+    "Who should pay for travel in a long-distance relationship?",
+    "Many couples share it, since the trip exists so you can see each other. Some each pay their own ticket; others pool all travel and visit costs and split the total."
+   ],
+   [
+    "How do we split costs if one of us travels more?",
+    "Pooling helps: add up travel and visit costs for the month and split the total 50/50 or by income, so it doesn't matter who made the trip."
+   ],
+   [
+    "Should the host pay during a visit?",
+    "It can work when you alternate visits. If one of you hosts much more often, pooling the costs is usually fairer."
+   ],
+   [
+    "How do we save for moving in together?",
+    "Start a small shared goal early, agree a monthly amount for each of you, and talk about who moves and what that person gives up."
    ]
   ],
   "image_size": [
