@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /dailyaffirmationsapp/tiktok/
 
 Sitemap: https://acanalab.com/sitemap.xml

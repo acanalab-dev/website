@@ -320,7 +320,8 @@ def build_sitemap(apps):
     rows = "\n".join(f"  <url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls)
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}\n</urlset>\n')
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    # The TikTok post queue (dailyaffirmationsapp/tiktok/, see _tools/build_tiktok.py) is a private work page.
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /dailyaffirmationsapp/tiktok/\n\nSitemap: {SITE}/sitemap.xml\n")
     return len(urls)
 
 

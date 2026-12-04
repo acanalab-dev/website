@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TikTok posts | Daily Affirmations</title>
+<link rel="icon" href="/favicon.svg">
+<style>
+:root { color-scheme: light dark; --bg:#f6f4fb; --card:#fff; --ink:#1f1a33; --mute:#6b6584; --brand:#6a5acd; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111018; --card:#1c1a26; --ink:#eeeaf8; --mute:#9a94b2; } }
+* { box-sizing: border-box; }
+body { margin:0; font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
+h1 { font-size: 24px; margin: 4px 0 4px; } .lead { color:var(--mute); margin:0 0 18px; font-size:14px; }
+.post { background:var(--card); border-radius:18px; padding:16px; margin:0 0 18px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
+.post.done { opacity:.55; }
+.head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+.head h2 { font-size:17px; margin:0; } .tag { font-size:12px; font-weight:700; padding:3px 9px; border-radius:20px; background:#ece8ff; color:var(--brand); white-space:nowrap; }
+.today .tag { background:var(--brand); color:#fff; }
+.strip { display:flex; gap:8px; overflow-x:auto; margin:12px -16px; padding:0 16px; scroll-snap-type:x mandatory; }
+.strip a { flex:0 0 31%; max-width:150px; scroll-snap-align:start; } .strip img { width:100%; border-radius:10px; display:block; aspect-ratio:9/16; object-fit:cover; background:#ddd; }
+pre { white-space:pre-wrap; font:inherit; font-size:14px; background:var(--bg); border-radius:12px; padding:12px; margin:0 0 12px; }
+.btns { display:flex; flex-wrap:wrap; gap:8px; }
+button { font:inherit; font-weight:650; border:0; border-radius:24px; padding:10px 16px; background:var(--brand); color:#fff; cursor:pointer; }
+button.alt { background:transparent; color:var(--brand); box-shadow: inset 0 0 0 1.5px var(--brand); }
+details { margin-top: 26px; color:var(--mute); font-size:14px; } details li { margin: 4px 0; }
+</style></head><body><main>
+<h1>TikTok posts</h1>
+<p class="lead">One photo carousel a day. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post.</p>
+<div id="posts"></div>
+<details><summary>Tips</summary><ul>
+<li>Post between 18:00 and 21:00 Zagreb time (morning in the US).</li>
+<li>Pick a calm trending sound from TikTok's suggestions, low volume is fine.</li>
+<li>On a computer you can schedule several days at once in TikTok Studio (tiktok.com/tiktokstudio › Upload › Schedule).</li>
+</ul></details>
+</main>
+<script>
+const POSTS = [{"date": "2026-12-04", "hook": "5 affirmations to read before you check your phone", "caption": "5 affirmations to read before you check your phone 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #morningaffirmations #morningroutine", "slides": ["2026-12-04/1.jpg", "2026-12-04/2.jpg", "2026-12-04/3.jpg", "2026-12-04/4.jpg", "2026-12-04/5.jpg", "2026-12-04/6.jpg", "2026-12-04/7.jpg"]}, {"date": "2026-12-05", "hook": "5 things you need to hear today", "caption": "5 things you need to hear today 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #selflove #selfloveaffirmations", "slides": ["2026-12-05/1.jpg", "2026-12-05/2.jpg", "2026-12-05/3.jpg", "2026-12-05/4.jpg", "2026-12-05/5.jpg", "2026-12-05/6.jpg", "2026-12-05/7.jpg"]}, {"date": "2026-12-06", "hook": "for when your mind won't slow down", "caption": "For when your mind won't slow down 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #anxietyrelief #calm", "slides": ["2026-12-06/1.jpg", "2026-12-06/2.jpg", "2026-12-06/3.jpg", "2026-12-06/4.jpg", "2026-12-06/5.jpg", "2026-12-06/6.jpg", "2026-12-06/7.jpg"]}, {"date": "2026-12-07", "hook": "for the days that feel like too much", "caption": "For the days that feel like too much 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #stressrelief #calm", "slides": ["2026-12-07/1.jpg", "2026-12-07/2.jpg", "2026-12-07/3.jpg", "2026-12-07/4.jpg", "2026-12-07/5.jpg", "2026-12-07/6.jpg", "2026-12-07/7.jpg"]}, {"date": "2026-12-08", "hook": "5 affirmations for your confidence era", "caption": "5 affirmations for your confidence era 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #confidence #selfbelief", "slides": ["2026-12-08/1.jpg", "2026-12-08/2.jpg", "2026-12-08/3.jpg", "2026-12-08/4.jpg", "2026-12-08/5.jpg", "2026-12-08/6.jpg", "2026-12-08/7.jpg"]}, {"date": "2026-12-09", "hook": "5 affirmations for the goals you keep quiet about", "caption": "5 affirmations for the goals you keep quiet about 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #success #goals", "slides": ["2026-12-09/1.jpg", "2026-12-09/2.jpg", "2026-12-09/3.jpg", "2026-12-09/4.jpg", "2026-12-09/5.jpg", "2026-12-09/6.jpg", "2026-12-09/7.jpg"]}, {"date": "2026-12-10", "hook": "5 affirmations to notice the good again", "caption": "5 affirmations to notice the good again 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #gratitude #grateful", "slides": ["2026-12-10/1.jpg", "2026-12-10/2.jpg", "2026-12-10/3.jpg", "2026-12-10/4.jpg", "2026-12-10/5.jpg", "2026-12-10/6.jpg", "2026-12-10/7.jpg"]}];
+const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Zagreb" });
+const done = JSON.parse(localStorage.getItem("ttDone") || "{}");
+const el = document.getElementById("posts");
+const fmt = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+const list = POSTS.filter(p => p.date >= today).concat(POSTS.filter(p => p.date < today).reverse());
+list.forEach(p => {
+  const s = document.createElement("section");
+  s.className = "post" + (p.date === today ? " today" : "") + (done[p.date] ? " done" : "");
+  const label = p.date === today ? "Today" : p.date < today ? "Past" : "Upcoming";
+  s.innerHTML = `<div class="head"><h2>${fmt(p.date)} · ${p.hook}</h2><span class="tag">${done[p.date] ? "Posted" : label}</span></div>
+    <div class="strip">${p.slides.map((u, i) => `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="Slide ${i + 1}"></a>`).join("")}</div>
+    <pre></pre><div class="btns"><button data-a="save">Save slides</button><button data-a="copy">Copy caption</button><button class="alt" data-a="done">${done[p.date] ? "Not posted" : "Mark posted"}</button></div>`;
+  s.querySelector("pre").textContent = p.caption;
+  s.querySelector(".btns").addEventListener("click", async (e) => {
+    const a = e.target.dataset.a, b = e.target;
+    if (a === "copy") { await navigator.clipboard.writeText(p.caption); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy caption", 1500); }
+    if (a === "done") { done[p.date] = !done[p.date]; localStorage.setItem("ttDone", JSON.stringify(done)); location.reload(); }
+    if (a === "save") {
+      b.textContent = "Preparing…";
+      try {
+        const files = await Promise.all(p.slides.map(async (u, i) => new File([await (await fetch(u)).blob()], `${p.date}-${i + 1}.jpg`, { type: "image/jpeg" })));
+        if (navigator.canShare && navigator.canShare({ files })) await navigator.share({ files });
+        else files.forEach(f => { const a = document.createElement("a"); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); });
+      } catch (err) {}
+      b.textContent = "Save slides";
+    }
+  });
+  el.appendChild(s);
+});
+</script></body></html>
