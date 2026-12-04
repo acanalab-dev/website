@@ -1168,5 +1168,47 @@
     "description": "\"My fresh perspective is valuable.\" Save this fresh start affirmation for when you need it. Find 50 more affirmations for new beginnings in our free guide. Download our iOS app: https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8",
     "link": "https://acanalab.com/dailyaffirmationsapp/guides/affirmations-for-new-beginnings/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
     "via": "rss"
+  },
+  {
+    "id": "affirmations-for-work-quote-5",
+    "slug": "affirmations-for-work",
+    "board": "Affirmations for Work",
+    "kind": "quote",
+    "publish": "2026-12-04T03:00:00",
+    "pin_title": "My evening belongs to me. | Work affirmation",
+    "description": "\"My evening belongs to me.\" Save this work affirmation for when you need it. Find 50 more affirmations for work in our free guide. Download our iOS app: https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8",
+    "link": "https://acanalab.com/dailyaffirmationsapp/guides/affirmations-for-work/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+    "text": "My evening belongs to me.",
+    "via": "rss"
+  },
+  {
+    "id": "positive-affirmations-for-kids-list-2",
+    "slug": "positive-affirmations-for-kids",
+    "board": "Affirmations for Kids",
+    "kind": "list",
+    "publish": "2026-12-04T04:00:00",
+    "pin_title": "Positive Affirmations for Kids: I like who I am.",
+    "description": "Positive Affirmations for Kids to save: I like who I am. Big feelings come and go. My worth isn't measured by likes or grades. Read all 50 in the free guide. Download our iOS app: https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8",
+    "link": "https://acanalab.com/dailyaffirmationsapp/guides/positive-affirmations-for-kids/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+    "items": [
+      "I like who I am.",
+      "Big feelings come and go.",
+      "My worth isn't measured by likes or grades.",
+      "I am enough, right now.",
+      "I can do hard things."
+    ],
+    "via": "rss"
+  },
+  {
+    "id": "affirmations-for-healing-quote-4",
+    "slug": "affirmations-for-healing",
+    "board": "Affirmations for Healing",
+    "kind": "quote",
+    "publish": "2026-12-04T05:00:00",
+    "pin_title": "Rest is part of healing. | Healing affirmation",
+    "description": "\"Rest is part of healing.\" Save this healing affirmation for when you need it. Find 50 more affirmations for healing in our free guide. Download our iOS app: https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8",
+    "link": "https://acanalab.com/dailyaffirmationsapp/guides/affirmations-for-healing/?utm_source=pinterest&utm_medium=social&utm_campaign=pins",
+    "text": "Rest is part of healing.",
+    "via": "rss"
   }
 ]
