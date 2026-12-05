@@ -48,18 +48,20 @@
   ]
  },
  {
+  "id": "2026-12-06",
   "date": "2026-12-06",
-  "slug": "affirmations-for-anxiety",
-  "hook": "for when your mind won't slow down",
-  "sub": "swipe slowly",
+  "topic": "anxiety",
+  "angle": "pain",
+  "hook": "stop replaying that conversation. read this instead",
+  "sub": "read till the end",
+  "caption": "Stop replaying that conversation. read this instead 🤍\n\nWhich one do you need to hear the most right now?\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #anxietyrelief #calm",
   "texts": [
-   "I am calm, I am warm, and I am safe.",
-   "I can feel anxious and still be okay.",
-   "I can come back to this later, when I'm rested.",
-   "I don't have to be perfect to be liked.",
-   "The day is done. I did enough."
+   "I give myself permission to stop replaying it.",
+   "I don't need to figure anything out tonight.",
+   "I can ask for help.",
+   "I deserve rest.",
+   "I grow stronger through challenges."
   ],
-  "caption": "For when your mind won't slow down 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #anxietyrelief #calm",
   "posted": false,
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-06/1.jpg",
@@ -72,18 +74,20 @@
   ]
  },
  {
+  "id": "2026-12-07",
   "date": "2026-12-07",
-  "slug": "affirmations-for-stress",
-  "hook": "for the days that feel like too much",
-  "sub": "screenshot your favorite",
+  "topic": "sleep",
+  "angle": "curiosity",
+  "hook": "what I tell myself before I fall asleep",
+  "sub": "swipe slowly",
+  "caption": "What I tell myself before I fall asleep 🤍\n\nWhich one are you keeping? Comment the number.\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #sleep #nightroutine",
   "texts": [
-   "Rest helps me handle tomorrow.",
-   "I keep perspective: this is one season.",
-   "My breath is my anchor.",
-   "I do what I can, and that is enough.",
-   "Not everything needs my reaction."
+   "My breath is slow and steady.",
+   "Tomorrow-me will handle tomorrow.",
+   "Good things are waiting for me tomorrow.",
+   "I did my best today.",
+   "I forgive myself for what didn't go to plan."
   ],
-  "caption": "For the days that feel like too much 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #stressrelief #calm",
   "posted": false,
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-07/1.jpg",
@@ -96,19 +100,37 @@
   ]
  },
  {
+  "id": "2026-12-08",
   "date": "2026-12-08",
-  "slug": "affirmations-for-confidence",
-  "hook": "5 affirmations for your confidence era",
-  "sub": "save this for later",
-  "texts": [
-   "I can be confident and still be kind.",
-   "I can explain my ideas clearly and calmly.",
-   "I don't have to impress anyone. I just have to show up as myself.",
-   "I can fail at something without being a failure.",
-   "I trust that I'll find my footing again."
-  ],
-  "caption": "5 affirmations for your confidence era 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #confidence #selfbelief",
+  "topic": "confidence",
+  "angle": "reframe",
+  "hook": "things I stopped saying to myself",
+  "sub": "what to say instead",
+  "caption": "Things I stopped saying to myself 🤍\n\nWhich one do you catch yourself saying the most?\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #confidence #mindset",
+  "texts": [],
   "posted": false,
+  "reframes": [
+   [
+    "i'm not ready",
+    "I'm ready enough to begin"
+   ],
+   [
+    "what if i fail",
+    "what if I learn exactly what I need"
+   ],
+   [
+    "i'm not smart enough for this",
+    "I can figure this out"
+   ],
+   [
+    "it's too late for me",
+    "it's not too late to start now"
+   ],
+   [
+    "they're better than me",
+    "there's room for me too"
+   ]
+  ],
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-08/1.jpg",
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-08/2.jpg",
@@ -120,18 +142,20 @@
   ]
  },
  {
+  "id": "2026-12-09",
   "date": "2026-12-09",
-  "slug": "affirmations-for-success",
-  "hook": "5 affirmations for the goals you keep quiet about",
-  "sub": "which one do you need today?",
+  "topic": "hard-days",
+  "angle": "question",
+  "hook": "which one did you need today?",
+  "sub": "screenshot your favorite",
+  "caption": "Which one did you need today? 🤍\n\nComment the number you picked.\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #healing #gentlereminder",
   "texts": [
-   "I define success on my own terms.",
-   "I break big goals into small, doable steps.",
-   "A setback is a setup for a comeback.",
-   "I am confident in my skills and keep improving them.",
-   "I can be ambitious and still rest."
+   "Every ending makes space for a new beginning.",
+   "I'm brave for choosing something new.",
+   "I am slowly becoming whole again.",
+   "I am gentle with myself today.",
+   "One small thing is still something."
   ],
-  "caption": "5 affirmations for the goals you keep quiet about 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #success #goals",
   "posted": false,
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-09/1.jpg",
@@ -144,18 +168,20 @@
   ]
  },
  {
+  "id": "2026-12-10",
   "date": "2026-12-10",
-  "slug": "gratitude-affirmations",
-  "hook": "5 affirmations to notice the good again",
-  "sub": "swipe slowly",
+  "topic": "gratitude",
+  "angle": "relatable",
+  "hook": "read this if you forgot how far you've come",
+  "sub": "save this for later",
+  "caption": "Read this if you forgot how far you've come 🤍\n\nWhich one hit you the hardest? Tell me the number.\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #gratitude #abundance",
   "texts": [
-   "I have people I can turn to, and that is a lot.",
-   "I'm thankful for the strength I didn't know I had.",
-   "I'm thankful for the times I got through something like this before.",
-   "I am grateful for the work that supports me.",
-   "My life is richer than I sometimes realize."
+   "I appreciate the people who make hard days lighter.",
+   "Every small saving adds up.",
+   "I can handle uncertainty with calm.",
+   "I can ask for help with my debt without shame.",
+   "Small moments of joy count, and I notice them."
   ],
-  "caption": "5 affirmations to notice the good again 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #gratitude #grateful",
   "posted": false,
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-10/1.jpg",
@@ -168,19 +194,37 @@
   ]
  },
  {
+  "id": "2026-12-11",
   "date": "2026-12-11",
-  "slug": "affirmations-for-sleep",
-  "hook": "read these before you sleep tonight",
-  "sub": "screenshot your favorite",
-  "texts": [
-   "Tomorrow will be a fun new day.",
-   "Nothing needs my attention right now.",
-   "My thoughts are slowing down.",
-   "I choose to think about something peaceful.",
-   "Sleep is helping me prepare for a new day."
-  ],
-  "caption": "Read these before you sleep tonight 🤍\n\nWhich one do you need today? Save this for when you need it.\n\nA new affirmation every morning in the Daily Affirmations app, free on the App Store (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #sleep #nightroutine",
+  "topic": "love",
+  "angle": "reframe",
+  "hook": "what I say to myself instead now",
+  "sub": "what to say instead",
+  "caption": "What I say to myself instead now 🤍\n\nWhich one do you catch yourself saying the most?\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #relationships #love",
+  "texts": [],
   "posted": false,
+  "reframes": [
+   [
+    "they'll leave if they see the real me",
+    "the right person stays for the real me"
+   ],
+   [
+    "i'm too needy",
+    "my needs are normal and okay"
+   ],
+   [
+    "i'll never find someone",
+    "love can find me as I am"
+   ],
+   [
+    "i have to earn love",
+    "I am worthy of love without earning it"
+   ],
+   [
+    "if they're quiet, i did something wrong",
+    "silence doesn't always mean something is wrong"
+   ]
+  ],
   "slides": [
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-11/1.jpg",
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-11/2.jpg",
@@ -189,6 +233,126 @@
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-11/5.jpg",
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-11/6.jpg",
    "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-11/7.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "topic": "work",
+  "angle": "pain",
+  "hook": "stop measuring your worth by your productivity",
+  "sub": "read till the end",
+  "caption": "Stop measuring your worth by your productivity 🤍\n\nWhich one do you need to hear the most right now?\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #worklife #worklifebalance",
+  "texts": [
+   "Today I focus on progress, not perfection.",
+   "I work in steady blocks, and I rest in between.",
+   "I pause, breathe, and choose my next step.",
+   "I stay calm and clear, even when the conversation is hard.",
+   "I leave work at work."
+  ],
+  "posted": false,
+  "slides": [
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/1.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/2.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/3.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/4.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/5.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/6.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12/7.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-12-2",
+  "date": "2026-12-12",
+  "topic": "mornings",
+  "angle": "curiosity",
+  "hook": "the 5 sentences I read before my coffee",
+  "sub": "swipe slowly",
+  "caption": "The 5 sentences I read before my coffee 🤍\n\nWhich one are you keeping? Comment the number.\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #morningroutine #morningaffirmations",
+  "texts": [
+   "Today, I count my wins.",
+   "Every day I practice, it gets easier.",
+   "I have handled hard days before, and I can handle this one.",
+   "Today, I'll look for one thing to be thankful for and say it out loud.",
+   "I am worthy of love."
+  ],
+  "posted": false,
+  "slides": [
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/1.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/2.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/3.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/4.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/5.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/6.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-12-2/7.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "topic": "self-worth",
+  "angle": "reframe",
+  "hook": "5 thoughts I replaced and it changed everything",
+  "sub": "what to say instead",
+  "caption": "5 thoughts I replaced and it changed everything 🤍\n\nWhich one do you catch yourself saying the most?\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #selflove #selfworth",
+  "texts": [],
+  "posted": false,
+  "reframes": [
+   [
+    "i'm not good enough",
+    "I am enough as I am, today"
+   ],
+   [
+    "everyone is doing better than me",
+    "I'm on my own timeline"
+   ],
+   [
+    "i'm too much",
+    "the right people like all of me"
+   ],
+   [
+    "i hate how i look",
+    "my body carries me through every day"
+   ],
+   [
+    "i should be further by now",
+    "I'm exactly where I need to start"
+   ]
+  ],
+  "slides": [
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/1.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/2.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/3.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/4.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/5.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/6.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13/7.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13-2",
+  "date": "2026-12-13",
+  "topic": "anxiety",
+  "angle": "question",
+  "hook": "which one are you saving for your next bad day?",
+  "sub": "screenshot your favorite",
+  "caption": "Which one are you saving for your next bad day? 🤍\n\nComment the number you picked.\n\nI get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n#affirmations #dailyaffirmations #positiveaffirmations #selfcare #anxietyrelief #calm",
+  "texts": [
+   "Right now, I choose to rest my mind.",
+   "Whatever happens, I will handle it in the morning.",
+   "My to-do list doesn't define my worth.",
+   "My evening is mine to enjoy.",
+   "I am safe right now."
+  ],
+  "posted": false,
+  "slides": [
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/1.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/2.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/3.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/4.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/5.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/6.jpg",
+   "https://acanalab.com/dailyaffirmationsapp/tiktok/2026-12-13-2/7.jpg"
   ]
  }
 ]

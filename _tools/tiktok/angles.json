@@ -1,0 +1,174 @@
+{
+ "_about": "Hook and reframe banks for _tools/build_tiktok.py. Each topic pulls list affirmations from its guides. Hooks are lowercase, TikTok style, under ~70 characters, and must fit 5 slides (say 5, or no number). Angles: relatable, pain, curiosity, question (list posts) and reframe (before/after posts from 'reframes': [what people tell themselves, what to say instead]). Add hooks or reframes freely; never edit ones already used (see _tools/seo/tiktok.json).",
+ "topics": {
+  "self-worth": {
+   "guides": ["self-love-affirmations", "affirmations-for-self-esteem", "affirmations-for-women"],
+   "tags": ["selflove", "selfworth"],
+   "hooks": {
+    "relatable": ["read this if you're always the one who's 'fine'", "for the girl who's too hard on herself", "if you keep comparing yourself to everyone online, read this"],
+    "pain": ["stop waiting to feel enough before you start living", "stop talking to yourself like you'd never talk to a friend", "stop shrinking yourself to make other people comfortable"],
+    "curiosity": ["5 things I wish someone told me at 20", "5 sentences that slowly fixed my self-talk", "what I tell myself on days I don't like myself"],
+    "question": ["which one do you need to hear today?", "be honest, which one is hardest to believe?"]
+   },
+   "reframes": [
+    ["i'm not good enough", "I am enough as I am, today"],
+    ["everyone is doing better than me", "I'm on my own timeline"],
+    ["i'm too much", "the right people like all of me"],
+    ["i hate how i look", "my body carries me through every day"],
+    ["i should be further by now", "I'm exactly where I need to start"],
+    ["i always mess things up", "I'm learning, and that's allowed"],
+    ["no one would miss me if i left the group chat", "people are glad I'm here"],
+    ["i need to earn rest", "I'm allowed to rest without earning it"],
+    ["i'm so awkward", "the right people find me easy to be around"],
+    ["i don't deserve good things", "good things are allowed to happen to me"]
+   ]
+  },
+  "anxiety": {
+   "guides": ["affirmations-for-anxiety", "affirmations-for-stress"],
+   "tags": ["anxietyrelief", "calm"],
+   "hooks": {
+    "relatable": ["read this if your mind won't slow down tonight", "for when your chest feels tight for no reason", "if you overthink every text you send, this is for you"],
+    "pain": ["stop replaying that conversation. read this instead", "stop trying to solve tomorrow tonight", "stop telling yourself to 'just calm down'"],
+    "curiosity": ["5 sentences I repeat when everything feels like too much", "what I say to myself before a hard phone call", "5 things my anxious brain needs to hear"],
+    "question": ["which one are you saving for your next bad day?", "which one do you need right now?"]
+   },
+   "reframes": [
+    ["what if everything goes wrong", "what if it goes better than I think"],
+    ["i can't handle this", "I've handled hard things before"],
+    ["they must be mad at me", "I don't have to guess what others feel"],
+    ["i need to fix this right now", "I can take this one step at a time"],
+    ["i'm overreacting", "my feelings make sense, and they will pass"],
+    ["i have to be ready for everything", "I can handle things as they come"],
+    ["something bad is about to happen", "right now, in this moment, I am safe"],
+    ["i'll never feel normal again", "this feeling is a wave, not a forever"]
+   ]
+  },
+  "sleep": {
+   "guides": ["affirmations-for-sleep"],
+   "tags": ["sleep", "nightroutine"],
+   "hooks": {
+    "relatable": ["read this if it's 2am and your brain is still going", "for the nights your thoughts get loud", "if you lie in bed replaying your whole day, read this"],
+    "pain": ["stop scrolling. read these 5 and put your phone down", "stop going to bed thinking about everything you didn't do"],
+    "curiosity": ["what I tell myself before I fall asleep", "5 sentences that make my nights quieter"],
+    "question": ["which one are you falling asleep to tonight?"]
+   },
+   "reframes": [
+    ["i didn't get anything done today", "I did enough today"],
+    ["i'll never fall asleep", "my body knows how to rest"],
+    ["tomorrow is going to be awful", "tomorrow can wait until tomorrow"],
+    ["i should have said something different", "today is over, and I let it go"],
+    ["i'm wasting my life", "rest is part of living well"],
+    ["i have so much to do", "the list will still be there, and so will I"]
+   ]
+  },
+  "confidence": {
+   "guides": ["affirmations-for-confidence", "affirmations-for-success", "affirmations-for-motivation"],
+   "tags": ["confidence", "mindset"],
+   "hooks": {
+    "relatable": ["read this before the thing you're scared of", "for when you can't get yourself to start", "if you keep waiting until you feel 'ready', read this"],
+    "pain": ["stop waiting for confidence. it comes after you start", "stop saying 'i'm not that kind of person'", "stop dimming your goals so they sound realistic"],
+    "curiosity": ["5 sentences I said before my first big yes", "what I tell myself before I walk into a room", "5 things confident people tell themselves"],
+    "question": ["which one are you saying before your next big moment?", "which one do you need to believe this week?"]
+   },
+   "reframes": [
+    ["i'm not ready", "I'm ready enough to begin"],
+    ["what if i fail", "what if I learn exactly what I need"],
+    ["i'm not smart enough for this", "I can figure this out"],
+    ["it's too late for me", "it's not too late to start now"],
+    ["they're better than me", "there's room for me too"],
+    ["i'll look stupid", "trying is never stupid"],
+    ["i don't feel motivated", "I can start before I feel ready"],
+    ["i'm just lucky", "I worked for this, and I earned it"]
+   ]
+  },
+  "hard-days": {
+   "guides": ["affirmations-for-healing", "affirmations-for-depression", "affirmations-for-new-beginnings"],
+   "tags": ["healing", "gentlereminder"],
+   "hooks": {
+    "relatable": ["read this if today felt heavy", "for the days you're still healing and no one knows", "if you're tired of pretending you're okay, read this"],
+    "pain": ["stop telling yourself you should be over it by now", "stop rushing your healing to make others comfortable"],
+    "curiosity": ["5 gentle things I tell myself on heavy days", "what I needed to hear when I was starting over"],
+    "question": ["which one did you need today?", "which one are you keeping for the hard days?"]
+   },
+   "reframes": [
+    ["i should be over this by now", "healing has no deadline"],
+    ["i'm a burden", "the people who love me want to help"],
+    ["i'm going backwards", "healing isn't a straight line"],
+    ["nothing will ever change", "small changes still count"],
+    ["i ruined everything", "I can begin again from here"],
+    ["i'm too broken", "I'm healing, not broken"],
+    ["i wasted so much time", "nothing I lived through was wasted"]
+   ]
+  },
+  "mornings": {
+   "guides": ["morning-affirmations", "short-positive-affirmations", "how-to-make-affirmations-a-habit"],
+   "tags": ["morningroutine", "morningaffirmations"],
+   "hooks": {
+    "relatable": ["read this before you check your phone", "for the mornings you don't want to get up", "if your first thought every morning is your to-do list, read this"],
+    "pain": ["stop starting your day with other people's news", "stop opening your inbox before you open your eyes"],
+    "curiosity": ["the 5 sentences I read before my coffee", "my 1-minute morning reset", "5 things I say to myself before 8am"],
+    "question": ["which one are you starting tomorrow with?", "pick one for today. which is it?"]
+   },
+   "reframes": [
+    ["ugh, another day", "a new day, a fresh start"],
+    ["i'm already behind", "I start from where I am"],
+    ["today is going to be stressful", "I can meet today one hour at a time"],
+    ["i have to do everything today", "I'll do what matters most first"],
+    ["i'm not a morning person", "I can make my mornings gentle"],
+    ["i never stick to anything", "one small step today is enough"]
+   ]
+  },
+  "gratitude": {
+   "guides": ["gratitude-affirmations", "abundance-affirmations", "money-affirmations"],
+   "tags": ["gratitude", "abundance"],
+   "hooks": {
+    "relatable": ["read this if you forgot how far you've come", "for when you feel like you have nothing going for you", "if money stress is all you think about lately, read this"],
+    "pain": ["stop waiting for 'one day' to feel grateful", "stop saying 'i can't afford to think about money'"],
+    "curiosity": ["5 sentences that changed how I think about money", "my tiny gratitude reset when everything feels lacking"],
+    "question": ["which one are you grateful for today?", "which one do you need this month?"]
+   },
+   "reframes": [
+    ["i never have enough", "I have enough for today"],
+    ["i'm bad with money", "I'm learning to take care of my money"],
+    ["good things don't happen to me", "I notice good things more each day"],
+    ["i'll be happy when", "I can find something good right now"],
+    ["i can't afford anything", "I choose where my money goes"],
+    ["my life is so boring", "small moments are part of a good life"]
+   ]
+  },
+  "love": {
+   "guides": ["affirmations-for-relationships"],
+   "tags": ["relationships", "love"],
+   "hooks": {
+    "relatable": ["read this if you're scared of being too much for them", "for the person who always loves harder", "send this to someone who needs it today"],
+    "pain": ["stop chasing people who make you guess", "stop apologizing for having needs"],
+    "curiosity": ["5 things I wish I told myself before my last relationship", "what secure people tell themselves in love"],
+    "question": ["which one would you send to your person?", "tag who needs to read this"]
+   },
+   "reframes": [
+    ["they'll leave if they see the real me", "the right person stays for the real me"],
+    ["i'm too needy", "my needs are normal and okay"],
+    ["i'll never find someone", "love can find me as I am"],
+    ["i have to earn love", "I am worthy of love without earning it"],
+    ["if they're quiet, i did something wrong", "silence doesn't always mean something is wrong"]
+   ]
+  },
+  "work": {
+   "guides": ["affirmations-for-work"],
+   "tags": ["worklife", "worklifebalance"],
+   "hooks": {
+    "relatable": ["read this before your next meeting", "for when work is all you can think about", "if sunday night already feels like monday, read this"],
+    "pain": ["stop measuring your worth by your productivity", "stop answering emails at midnight"],
+    "curiosity": ["5 things I tell myself on a hard work day", "what I say to myself before a big presentation"],
+    "question": ["which one are you taking into monday?"]
+   },
+   "reframes": [
+    ["i'm not doing enough", "I'm doing a good job with what I have"],
+    ["everyone will see i don't know what i'm doing", "I'm allowed to still be learning"],
+    ["i can't say no", "I can say no and still be kind"],
+    ["my boss hates me", "one hard moment doesn't define my work"],
+    ["i'm so behind", "I'll do the next thing, then the next"]
+   ]
+  }
+ }
+}
