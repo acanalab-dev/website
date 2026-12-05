@@ -59,6 +59,8 @@ HOOKS = {
     "money-affirmations": (["5 money affirmations that feel realistic", "affirmations for a calmer money mindset", "say these before you check your bank app"], ["moneymindset", "financialfreedom"]),
     "affirmations-for-women": (["5 affirmations every woman needs to hear", "for the woman who does it all", "a reminder for you, sis"], ["womenempowerment", "selfworth"]),
     "affirmations-for-motivation": (["read this when you can't get started", "5 affirmations to get you moving", "for the days motivation won't show up"], ["motivation", "mindset"]),
+    "do-affirmations-work": (["5 affirmations your brain will actually believe", "affirmations that don't feel fake", "if affirmations feel cringe, try these"], ["mindset", "selfgrowth"]),
+    "how-to-make-affirmations-a-habit": (["5 affirmations to say every single day", "start your daily affirmation habit with these", "one minute a day, 5 sentences"], ["dailyhabits", "morningroutine"]),
     "affirmations-for-new-beginnings": (["5 affirmations for a fresh start", "read this before your new chapter", "it's not too late to begin again"], ["newbeginnings", "freshstart"]),
 }
 SUBS = ["save this for later", "which one do you need today?", "swipe slowly", "screenshot your favorite"]
