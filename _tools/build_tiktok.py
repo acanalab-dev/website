@@ -60,6 +60,8 @@ QUESTIONS = {
 STORE_CTA = "Daily Affirmations: Self Worth"
 STORE_SUB = "Search on the App Store"
 CAPTION_CTA = 'search "Daily Affirmations: Self Worth" on the App Store'
+# Pinned comment for every post (Jurica's wording, 2026-12-06). No URL: TikTok hides link comments.
+COMMENT = "The app is Daily Affirmations: Self Worth on the App Store \u2764\ufe0f a new affirmation every day on your phone"
 BASE_TAGS = ["affirmations", "dailyaffirmations", "positiveaffirmations", "selfcare"]
 SLUG_TOPIC = {g: t for t, d in TOPICS.items() for g in d["guides"]}
 
@@ -200,7 +202,7 @@ def write_outputs(state):
     public = []
     for p in sorted(state, key=lambda p: (p["date"], pid_of(p))):
         public.append({"id": pid_of(p), "date": p["date"], "slot": 2 if pid_of(p).endswith("-2") else 1,
-                       "hook": p["hook"], "angle": p.get("angle", "relatable"), "caption": p["caption"],
+                       "hook": p["hook"], "angle": p.get("angle", "relatable"), "caption": p["caption"], "comment": COMMENT,
                        "slides": p["slides"]})
     (OUT / "posts.json").write_text(json.dumps(public, indent=2, ensure_ascii=False) + "\n")
     # The page uses relative slide paths so it also works on a local preview.

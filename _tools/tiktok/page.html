@@ -25,7 +25,7 @@ button.alt { background:transparent; color:var(--brand); box-shadow: inset 0 0 0
 details { margin-top: 26px; color:var(--mute); font-size:14px; } details li { margin: 4px 0; }
 </style></head><body><main>
 <h1>TikTok posts</h1>
-<p class="lead">Two carousels a day (one a day until Dec 12). Post around <b>15:00</b> and <b>21:00</b> Zagreb time. Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post.</p>
+<p class="lead">Two carousels a day (one a day until Dec 12). Post around <b>15:00</b> and <b>21:00</b> Zagreb time. Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post. Then tap <b>Copy comment</b>, comment it on your post and pin it (long-press › Pin).</p>
 <div id="posts"></div>
 <details><summary>Tips</summary><ul>
 <li>15:00 and 21:00 Zagreb time are morning and lunch on the US East Coast. Keep posts at least a few hours apart.</li>
@@ -54,11 +54,12 @@ list.forEach(p => {
   const label = done[k] ? "Posted" : skip[k] ? "Skipped" : p.date === today ? "Today" : p.date < today ? "Past" : "Upcoming";
   s.innerHTML = `<div class="head"><h2>${fmt(p.date)}${when} · ${p.hook}</h2><span class="tag">${label}</span></div>
     <div class="strip">${p.slides.map((u, i) => `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="Slide ${i + 1}"></a>`).join("")}</div>
-    <pre></pre><div class="btns"><button data-a="save">Save slides</button><button data-a="copy">Copy caption</button><button class="alt" data-a="done">${done[k] ? "Not posted" : "Mark posted"}</button><button class="alt" data-a="skip">${skip[k] ? "Unskip" : "Skip"}</button></div>`;
+    <pre></pre><div class="btns"><button data-a="save">Save slides</button><button data-a="copy">Copy caption</button><button data-a="comment">Copy comment</button><button class="alt" data-a="done">${done[k] ? "Not posted" : "Mark posted"}</button><button class="alt" data-a="skip">${skip[k] ? "Unskip" : "Skip"}</button></div>`;
   s.querySelector("pre").textContent = p.caption;
   s.querySelector(".btns").addEventListener("click", async (e) => {
     const a = e.target.dataset.a, b = e.target;
     if (a === "copy") { await navigator.clipboard.writeText(p.caption); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy caption", 1500); }
+    if (a === "comment") { await navigator.clipboard.writeText(p.comment); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy comment", 1500); }
     if (a === "done") { done[k] = !done[k]; save(); location.reload(); }
     if (a === "skip") { skip[k] = !skip[k]; save(); location.reload(); }
     if (a === "save") {
