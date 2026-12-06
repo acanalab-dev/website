@@ -55,6 +55,10 @@ QUESTIONS = {
     "question": "Comment the number you picked.",
     "reframe": "Which one do you catch yourself saying the most?",
 }
+# Personal TikTok account (Jurica, 2026-12-06): no clickable bio link without business
+# verification or 1,000 followers, so posts point to an App Store search instead.
+STORE_CTA = "Search \u201cacanalab\u201d on the App Store"
+CAPTION_CTA = 'search "acanalab" on the App Store'
 BASE_TAGS = ["affirmations", "dailyaffirmations", "positiveaffirmations", "selfcare"]
 SLUG_TOPIC = {g: t for t, d in TOPICS.items() for g in d["guides"]}
 
@@ -145,7 +149,7 @@ def make_post(pid, date, state):
                 continue
             hook = choose_hook(topic, angle, state)
             caption = (f"{hook[0].upper() + hook[1:]} 🤍\n\n{QUESTIONS[angle]}\n\n"
-                       "I get a new one every morning on my lock screen from the Daily Affirmations app (link in bio).\n\n"
+                       f"I get a new one every morning on my lock screen from the Daily Affirmations app ({CAPTION_CTA}).\n\n"
                        + " ".join("#" + h for h in BASE_TAGS + TOPICS[topic]["tags"]))
             post = {"id": pid, "date": date, "topic": topic, "angle": angle, "hook": hook,
                     "sub": SUBS[angle], "caption": caption, "texts": [], "posted": False}
@@ -177,7 +181,7 @@ def render(post):
                        day=dt.date.fromisoformat(post["date"]).strftime("%A %-d %B"))
         jobs.append(job)
     jobs.append({"out": str(d / f"{SLIDES + 2}.jpg"), "kind": "cta",
-                 "hook": "Get one like this every morning", "sub": "Daily Affirmations · free on the App Store"})
+                 "hook": "Get one like this every morning", "sub": "Daily Affirmations · free on iPhone", "pill": STORE_CTA})
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(jobs, f)
     env = dict(os.environ, NODE_PATH=subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())

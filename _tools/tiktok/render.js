@@ -30,7 +30,7 @@ body { width: 1080px; height: 1920px; font-family: Nunito, sans-serif; -webkit-f
 .mark { position: absolute; bottom: 560px; left: 0; right: 60px; text-align: center; font-size: 30px; font-weight: 700; letter-spacing: .06em; opacity: .7; }
 .hook { font-family: Lora, serif; font-weight: 600; font-size: 104px; line-height: 1.1; letter-spacing: -.015em; }
 .sub { margin-top: 56px; font-size: 44px; font-weight: 700; opacity: .92; }
-.pill { display: inline-block; margin: 60px auto 0; padding: 26px 46px; border-radius: 80px; font-size: 42px; font-weight: 800; background: rgba(255,255,255,.88); color: #4b3a8f; }
+.pill { display: inline-block; white-space: nowrap; margin: 60px auto 0; padding: 26px 40px; border-radius: 80px; font-size: 36px; font-weight: 800; background: rgba(255,255,255,.88); color: #4b3a8f; }
 .brand { background: linear-gradient(160deg, #667eea 0%, #764ba2 100%); color: #fff; }
 .cta img { width: 260px; height: 260px; border-radius: 58px; margin: 0 auto 60px; box-shadow: 0 24px 60px rgba(0,0,0,.3); }
 .cta .hook { font-size: 92px; }
@@ -74,7 +74,7 @@ function slide(j) {
     return `<div class="s${light}" style="${bg}">${dim}<div class="num">${j.n} / ${j.of}</div><div class="safe"><div class="lbl">Instead of</div><div class="old">“${esc(j.old)}”</div><div class="instead">Try</div><div class="q ${b.font}${j.text.length > 52 ? " long" : ""}">${esc(j.text)}</div></div><div class="mark">Daily Affirmations</div></div>`;
   if (j.kind === "card")
     return `<div class="s${light}" style="${bg}">${dim}<div class="num">${j.n} / ${j.of}</div><div class="safe"><div class="q ${b.font}${j.text.length > 52 ? " long" : ""}">${esc(j.text)}</div></div><div class="mark">Daily Affirmations</div></div>`;
-  return `<div class="s brand cta"><div class="safe"><img src="file://${root}/app-icon.png"><div class="hook">${esc(j.hook)}</div><div class="sub">${esc(j.sub)}</div><div><span class="pill">Link in bio</span></div></div></div>`;
+  return `<div class="s brand cta"><div class="safe"><img src="file://${root}/app-icon.png"><div class="hook">${esc(j.hook)}</div><div class="sub">${esc(j.sub)}</div><div><span class="pill">${esc(j.pill || "Link in bio")}</span></div></div></div>`;
 }
 
 (async () => {
