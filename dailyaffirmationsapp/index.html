@@ -120,6 +120,9 @@ section.slim { padding: 48px 0; }
 .box h3 { margin: 0 0 6px; font-size: 20px; }
 .box p { margin: 0; color: var(--muted); text-wrap: pretty; }
 .box .trust { margin-top: 14px; font-size: 14px; }
+.social { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
+.social a { display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+.social a:hover { border-color: currentColor; }
 .box.get img { width: 56px; height: 56px; border-radius: 13px; margin-bottom: 12px; }
 .box.get .store { margin-top: 16px; }
 section:not(.alt) .box { background: var(--panel); }
@@ -153,7 +156,8 @@ footer .love { margin-top: 8px; } footer .love span { color: #e2667a; }
    "installUrl": "https://apps.apple.com/app/id6809586170",
    "sameAs": [
     "https://apps.apple.com/app/id6809586170",
-    "https://www.pinterest.com/getdailyaffirmationsapp/"
+    "https://www.pinterest.com/getdailyaffirmationsapp/",
+    "https://www.tiktok.com/@getaffirmationsapp"
    ],
    "image": "https://acanalab.com/dailyaffirmationsapp/og-image.jpg",
    "description": "Daily Affirmations is a free iPhone app with fresh positive affirmations every day, streaks, gentle reminders, Home Screen and Lock Screen widgets and shareable cards. Free with no time limit; Premium adds widgets, up to 30 affirmations a day, every category, every card style and unlimited favorites.",
@@ -289,6 +293,8 @@ footer .love { margin-top: 8px; } footer .love span { color: #e2667a; }
         <div class="box" id="support">
           <h3>Questions or ideas?</h3>
           <p>Write to us at <a href="mailto:support@acanalab.com?subject=Daily%20Affirmations%20app%20support">support@acanalab.com</a>. We're happy to help.</p>
+          <p class="trust">Daily affirmations in your feed too:</p>
+          <div class="social"><a href="https://www.tiktok.com/@getaffirmationsapp" target="_blank" rel="me noopener">TikTok</a><a href="https://www.pinterest.com/getdailyaffirmationsapp/" target="_blank" rel="me noopener">Pinterest</a></div>
           <p class="trust">No sign-up, no third-party ads, no tracking.</p>
         </div>
       </div>
@@ -296,7 +302,7 @@ footer .love { margin-top: 8px; } footer .love span { color: #e2667a; }
   </section>
 </main>
 
-<footer><div><b>© 2026 acanalab</b><a href="guides/">Guides</a><a href="privacy-policy">Privacy Policy</a><a href="terms-of-use">Terms of Use</a><a href="mailto:support@acanalab.com?subject=Daily%20Affirmations%20app%20support">Support</a></div><div class="love">Made with <span aria-label="love">♥</span> in Europe</div></footer>
+<footer><div><b>© 2026 acanalab</b><a href="guides/">Guides</a><a href="privacy-policy">Privacy Policy</a><a href="terms-of-use">Terms of Use</a><a href="mailto:support@acanalab.com?subject=Daily%20Affirmations%20app%20support">Support</a><a href="https://www.tiktok.com/@getaffirmationsapp" target="_blank" rel="me noopener">TikTok</a><a href="https://www.pinterest.com/getdailyaffirmationsapp/" target="_blank" rel="me noopener">Pinterest</a></div><div class="love">Made with <span aria-label="love">♥</span> in Europe</div></footer>
 
 <script src="store.js?v=2"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4be6ca5b24cc460ebc172901ce154768"}'></script><!-- End Cloudflare Web Analytics -->

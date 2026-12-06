@@ -60,7 +60,7 @@ inject("dailyaffirmationsapp/index.html", [
      "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication",
      "url": f"{SITE}/dailyaffirmationsapp/",
      "installUrl": "https://apps.apple.com/app/id6809586170",
-     "sameAs": ["https://apps.apple.com/app/id6809586170", "https://www.pinterest.com/getdailyaffirmationsapp/"],
+     "sameAs": ["https://apps.apple.com/app/id6809586170", "https://www.pinterest.com/getdailyaffirmationsapp/", "https://www.tiktok.com/@getaffirmationsapp"],
      "image": f"{SITE}/dailyaffirmationsapp/og-image.jpg",
      "description": ("Daily Affirmations is a free iPhone app with fresh positive affirmations every day, "
                      "streaks, gentle reminders, Home Screen and Lock Screen widgets and shareable cards. "

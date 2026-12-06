@@ -47,6 +47,8 @@ APPS = [
         "campaigns": True,
         # Phone shown next to the App Store badge on every guide (the hero's front phone).
         "box_image": ["img/phone-today.webp", 560, 1151, "The Today screen of Daily Affirmations with an affirmation card"],
+        # Social profiles, linked in every guide's footer.
+        "social": [["TikTok", "https://www.tiktok.com/@getaffirmationsapp"], ["Pinterest", "https://www.pinterest.com/getdailyaffirmationsapp/"]],
     },
     {
         "folder": "honeynest",
@@ -180,7 +182,8 @@ class App:
     def foot(self):
         p = self.path
         script = "" if self.cta else f'<script src="{p}store.js?v={self.store_v}"></script>\n'
-        return script + f"""<footer><div><b>© 2026 acanalab</b><a href="{p}">{e(self.name)}</a><a href="{p}guides/">Guides</a><a href="{p}privacy-policy">Privacy Policy</a><a href="{p}terms-of-use">Terms of Use</a></div></footer>
+        social = "".join(f'<a href="{e(u)}" target="_blank" rel="me noopener">{e(n)}</a>' for n, u in self.cfg.get("social", []))
+        return script + f"""<footer><div><b>© 2026 acanalab</b><a href="{p}">{e(self.name)}</a><a href="{p}guides/">Guides</a><a href="{p}privacy-policy">Privacy Policy</a><a href="{p}terms-of-use">Terms of Use</a>{social}</div></footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4be6ca5b24cc460ebc172901ce154768"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
