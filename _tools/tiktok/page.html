@@ -12,7 +12,12 @@ body { margin:0; font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", 
 main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
 h1 { font-size: 24px; margin: 4px 0 4px; } .lead { color:var(--mute); margin:0 0 18px; font-size:14px; }
 .post { background:var(--card); border-radius:18px; padding:16px; margin:0 0 18px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
-.post.done, .post.skip { opacity:.5; } .post.skip .strip, .post.skip pre { display:none; }
+.post.done, .post.skip { opacity:.6; padding:12px 16px; margin-bottom:10px; }
+.post.done:not(.open) .strip, .post.done:not(.open) pre, .post.done:not(.open) .btns,
+.post.skip:not(.open) .strip, .post.skip:not(.open) pre, .post.skip:not(.open) .btns { display:none; }
+.post.done:not(.open) h2, .post.skip:not(.open) h2 { font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.post.done .head, .post.skip .head { cursor:pointer; } .post.open { opacity:1; padding:16px; }
+.post.done .head h2::before, .post.skip .head h2::before { content:"\25B8  "; color:var(--mute); } .post.open .head h2::before { content:"\25BE  "; }
 .head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
 .head h2 { font-size:17px; margin:0; } .tag { font-size:12px; font-weight:700; padding:3px 9px; border-radius:20px; background:#ece8ff; color:var(--brand); white-space:nowrap; }
 .today .tag { background:var(--brand); color:#fff; }
@@ -74,6 +79,7 @@ list.forEach(p => {
     <div class="strip">${p.slides.map((u, i) => `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="Slide ${i + 1}"></a>`).join("")}</div>
     <pre></pre><div class="btns"><button data-a="save" class="m">Save slides</button><button data-a="zip">Download images</button><button data-a="copy">Copy caption</button><button data-a="comment">Copy comment</button><button class="alt" data-a="done">${done[k] ? "Not posted" : "Mark posted"}</button><button class="alt" data-a="skip">${skip[k] ? "Unskip" : "Skip"}</button></div>`;
   s.querySelector("pre").textContent = p.caption;
+  s.querySelector(".head").addEventListener("click", () => { if (done[k] || skip[k]) s.classList.toggle("open"); });
   s.querySelector(".btns").addEventListener("click", async (e) => {
     const a = e.target.dataset.a, b = e.target;
     if (a === "copy") { await navigator.clipboard.writeText(p.caption); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy caption", 1500); }
