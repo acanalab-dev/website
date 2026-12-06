@@ -152,7 +152,7 @@ def make_post(pid, date, state):
                 continue
             hook = choose_hook(topic, angle, state)
             caption = (f"{hook[0].upper() + hook[1:]} 🤍\n\n{QUESTIONS[angle]}\n\n"
-                       f"I get a new one every morning on my lock screen from the Daily Affirmations app ({CAPTION_CTA}).\n\n"
+                       f"I get a new one every day on my lock screen from the Daily Affirmations app ({CAPTION_CTA}).\n\n"
                        + " ".join("#" + h for h in BASE_TAGS + TOPICS[topic]["tags"]))
             post = {"id": pid, "date": date, "topic": topic, "angle": angle, "hook": hook,
                     "sub": SUBS[angle], "caption": caption, "texts": [], "posted": False}
@@ -184,7 +184,7 @@ def render(post):
                        day=dt.date.fromisoformat(post["date"]).strftime("%A %-d %B"))
         jobs.append(job)
     jobs.append({"out": str(d / f"{SLIDES + 2}.jpg"), "kind": "cta",
-                 "hook": "Get one like this every morning", "sub": STORE_SUB, "pill": STORE_CTA})
+                 "hook": "Get one like this every day", "sub": STORE_SUB, "pill": STORE_CTA})
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(jobs, f)
     env = dict(os.environ, NODE_PATH=subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
