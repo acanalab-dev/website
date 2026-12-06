@@ -25,7 +25,7 @@ button.alt { background:transparent; color:var(--brand); box-shadow: inset 0 0 0
 details { margin-top: 26px; color:var(--mute); font-size:14px; } details li { margin: 4px 0; }
 </style></head><body><main>
 <h1>TikTok posts</h1>
-<p class="lead">Two carousels a day (one a day until Dec 12). Post around <b>15:00</b> and <b>21:00</b> Zagreb time. Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post. Then tap <b>Copy comment</b>, comment it on your post and pin it (long-press › Pin).</p>
+<p class="lead">Two carousels a day (one a day until Dec 12). Post around <b>15:00</b> and <b>21:00</b> Zagreb time. Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post. Then tap <b>Copy comment</b>, comment it on your post and pin it (long-press › Pin). On a laptop, <b>Download images</b> gives you all 7 slides in one zip for TikTok Studio.</p>
 <div id="posts"></div>
 <details><summary>Tips</summary><ul>
 <li>15:00 and 21:00 Zagreb time are morning and lunch on the US East Coast. Keep posts at least a few hours apart.</li>
@@ -38,6 +38,24 @@ details { margin-top: 26px; color:var(--mute); font-size:14px; } details li { ma
 </main>
 <script>
 const POSTS = __POSTS__;
+// Minimal stored (uncompressed) zip, so a laptop gets all 7 slides in one download.
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = (b) => { let c = 0xffffffff; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+function makeZip(files) {
+  const enc = new TextEncoder(), parts = [], dir = []; let off = 0;
+  const u16 = (v) => [v & 255, (v >> 8) & 255], u32 = (v) => [v & 255, (v >> 8) & 255, (v >> 16) & 255, (v >>> 24) & 255];
+  for (const f of files) {
+    const name = enc.encode(f.name), crc = crc32(f.data), n = f.data.length;
+    const common = [...u16(20), ...u16(0), ...u16(0), ...u16(0), ...u16(33), ...u32(crc), ...u32(n), ...u32(n), ...u16(name.length), ...u16(0)];
+    const local = new Uint8Array([...u32(0x04034b50), ...common]);
+    parts.push(local, name, f.data);
+    dir.push(new Uint8Array([...u32(0x02014b50), ...u16(20), ...common, ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), name);
+    off += local.length + name.length + n;
+  }
+  const size = dir.reduce((a, d) => a + d.length, 0);
+  const end = new Uint8Array([...u32(0x06054b50), ...u16(0), ...u16(0), ...u16(files.length), ...u16(files.length), ...u32(size), ...u32(off), ...u16(0)]);
+  return new Blob([...parts, ...dir, end], { type: "application/zip" });
+}
 const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Zagreb" });
 const load = (k) => JSON.parse(localStorage.getItem(k) || "{}");
 const done = load("ttDone"), skip = load("ttSkip");
@@ -54,7 +72,7 @@ list.forEach(p => {
   const label = done[k] ? "Posted" : skip[k] ? "Skipped" : p.date === today ? "Today" : p.date < today ? "Past" : "Upcoming";
   s.innerHTML = `<div class="head"><h2>${fmt(p.date)}${when} · ${p.hook}</h2><span class="tag">${label}</span></div>
     <div class="strip">${p.slides.map((u, i) => `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="Slide ${i + 1}"></a>`).join("")}</div>
-    <pre></pre><div class="btns"><button data-a="save">Save slides</button><button data-a="copy">Copy caption</button><button data-a="comment">Copy comment</button><button class="alt" data-a="done">${done[k] ? "Not posted" : "Mark posted"}</button><button class="alt" data-a="skip">${skip[k] ? "Unskip" : "Skip"}</button></div>`;
+    <pre></pre><div class="btns"><button data-a="save" class="m">Save slides</button><button data-a="zip">Download images</button><button data-a="copy">Copy caption</button><button data-a="comment">Copy comment</button><button class="alt" data-a="done">${done[k] ? "Not posted" : "Mark posted"}</button><button class="alt" data-a="skip">${skip[k] ? "Unskip" : "Skip"}</button></div>`;
   s.querySelector("pre").textContent = p.caption;
   s.querySelector(".btns").addEventListener("click", async (e) => {
     const a = e.target.dataset.a, b = e.target;
@@ -62,6 +80,14 @@ list.forEach(p => {
     if (a === "comment") { await navigator.clipboard.writeText(p.comment); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy comment", 1500); }
     if (a === "done") { done[k] = !done[k]; save(); location.reload(); }
     if (a === "skip") { skip[k] = !skip[k]; save(); location.reload(); }
+    if (a === "zip") {
+      b.textContent = "Preparing…";
+      try {
+        const files = await Promise.all(p.slides.map(async (u, i) => ({ name: `${k}-${i + 1}.jpg`, data: new Uint8Array(await (await fetch(u)).arrayBuffer()) })));
+        const link = document.createElement("a"); link.href = URL.createObjectURL(makeZip(files)); link.download = `tiktok-${k}.zip`; link.click();
+      } catch (err) {}
+      b.textContent = "Download images";
+    }
     if (a === "save") {
       b.textContent = "Preparing…";
       try {
