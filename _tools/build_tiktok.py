@@ -57,8 +57,9 @@ QUESTIONS = {
 }
 # Personal TikTok account (Jurica, 2026-12-06): no clickable bio link without business
 # verification or 1,000 followers, so posts point to an App Store search instead.
-STORE_CTA = "Search \u201cacanalab\u201d on the App Store"
-CAPTION_CTA = 'search "acanalab" on the App Store'
+STORE_CTA = "Daily Affirmations: Self Worth"
+STORE_SUB = "Search on the App Store"
+CAPTION_CTA = 'search "Daily Affirmations: Self Worth" on the App Store'
 BASE_TAGS = ["affirmations", "dailyaffirmations", "positiveaffirmations", "selfcare"]
 SLUG_TOPIC = {g: t for t, d in TOPICS.items() for g in d["guides"]}
 
@@ -181,7 +182,7 @@ def render(post):
                        day=dt.date.fromisoformat(post["date"]).strftime("%A %-d %B"))
         jobs.append(job)
     jobs.append({"out": str(d / f"{SLIDES + 2}.jpg"), "kind": "cta",
-                 "hook": "Get one like this every morning", "sub": "Daily Affirmations · free on iPhone", "pill": STORE_CTA})
+                 "hook": "Get one like this every morning", "sub": STORE_SUB, "pill": STORE_CTA})
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(jobs, f)
     env = dict(os.environ, NODE_PATH=subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
