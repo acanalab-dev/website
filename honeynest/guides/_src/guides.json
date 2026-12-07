@@ -256,6 +256,7 @@
   "app_text": "HoneyNest is built for this: you both log shared expenses from your own iPhones, note who paid, and sort them into Home, Lifestyle and Personal. Rent and bills can repeat each month, and HoneyNest shows each partner's total, percentage and the difference for any period. It's free; Premium adds your complete expense history.",
   "published": "2026-10-26",
   "related": [
+   "splitting-household-supplies-and-toiletries",
    "splitting-holiday-and-gift-costs-as-a-couple",
    "how-to-split-subscriptions-with-your-partner",
    "splitwise-alternative-for-couples",
@@ -347,6 +348,7 @@
   "app_text": "In HoneyNest, each of you logs grocery shops from your own iPhone with the amount and who paid, in the Home category, and personal extras can go in Personal so they stay out of the shared totals. HoneyNest shows each partner's total, percentage and the difference, so a monthly settle-up takes one look. It's free; Premium adds your complete expense history.",
   "published": "2026-10-28",
   "related": [
+   "splitting-household-supplies-and-toiletries",
    "fair-way-to-split-household-chores-and-costs",
    "how-to-track-shared-expenses",
    "how-to-split-bills-with-your-partner",
@@ -738,6 +740,7 @@
   "app_text": "HoneyNest takes care of the money side: log household purchases in the Home tab from either of your iPhones and note who paid. It shows each partner's total, percentage and the difference for the period you pick, and recurring monthly costs like a cleaner come back for you to approve, edit or skip. It splits shared costs 50/50 and doesn't track chores. It's free; Premium adds your complete expense history.",
   "published": "2026-11-06",
   "related": [
+   "splitting-household-supplies-and-toiletries",
    "splitting-costs-when-one-partner-works-from-home",
    "how-to-split-bills-with-your-partner",
    "splitting-groceries-with-your-partner",
@@ -1300,6 +1303,47 @@
    [
     "How do we save for moving in together?",
     "Start a small shared goal early, agree a monthly amount for each of you, and talk about who moves and what that person gives up."
+   ]
+  ],
+  "image_size": [
+   600,
+   1298
+  ]
+ },
+ {
+  "slug": "splitting-household-supplies-and-toiletries",
+  "ct": "household-supplies",
+  "keyword": "splitting household supplies and toiletries",
+  "title": "Splitting Household Supplies and Toiletries as a Couple",
+  "h1": "Splitting household supplies and toiletries as a couple",
+  "description": "How couples can split household supplies and toiletries: sort shared from personal items, pick a simple way to pay, handle bulk buys and pricier brands, with a worked example.",
+  "lead": "Toilet paper, detergent and toothpaste are cheap one at a time but add up, often on one partner's card. Here's how to sort shared from personal items, pick a simple way to pay and handle bulk buys, with a worked example.",
+  "card": "Shared vs personal items, a supplies kitty and bulk buys.",
+  "image": "img/04-add.jpg",
+  "image_alt": "HoneyNest adding a shared expense",
+  "app_text": "HoneyNest keeps supplies in its Home tab, alongside groceries and bills, while its Personal tab holds your own purchases, like skincare, privately on your phone. Either of you logs a shop from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference, so a monthly settle-up takes a minute. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
+  "published": "2026-12-07",
+  "related": [
+   "splitting-groceries-with-your-partner",
+   "fair-way-to-split-household-chores-and-costs",
+   "how-to-track-shared-expenses"
+  ],
+  "faq": [
+   [
+    "Should couples split toiletries?",
+    "Toiletries you both use, like hand soap or toothpaste, are often shared. Products only one of you uses, like skincare or razors, are usually personal."
+   ],
+   [
+    "How do we split household supplies fairly?",
+    "Many couples add them to the grocery shop and split it the usual way. Others each pay a set amount into a small supplies kitty every month."
+   ],
+   [
+    "What if one of us wants a pricier brand?",
+    "A simple rule is that the shared budget covers a normal version and the person who wants the upgrade pays the difference."
+   ],
+   [
+    "How do we handle bulk buys?",
+    "Log them when you buy them and look at a few months together, since big packs make some months look expensive and others look free."
    ]
   ],
   "image_size": [

@@ -535,5 +535,22 @@
       "contextual: who pays on dates guide (tip)",
       "related: dates, couples-trip, saving-for-a-goal guides"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "keyword": "splitting household supplies and toiletries",
+    "slug": "splitting-household-supplies-and-toiletries",
+    "source": "backlog (Jurica OK 2026-11-16; no Search Console rows for /honeynest/ yet)",
+    "gsc": {
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "note": "Search Console pull for /honeynest/ on 2026-12-07 returned no rows yet"
+    },
+    "links_from": [
+      "/honeynest/guides/ (hub)",
+      "contextual: groceries guide (household supplies)",
+      "related: groceries, chores, track guides"
+    ]
   }
 ]
