@@ -48,9 +48,9 @@
     "app_text": "Not ready to write your own yet? Daily Affirmations has hundreds of affirmations across categories like confidence, gratitude and calm. Save the ones that feel true as favorites, and on iPhones with Apple Intelligence an on-device AI take sums up the themes you keep coming back to, a good starting point for writing your own.",
     "published": "2026-10-21",
     "related": [
+      "i-am-affirmations",
       "how-to-make-affirmations-a-habit",
-      "do-affirmations-work",
-      "short-positive-affirmations"
+      "do-affirmations-work"
     ],
     "faq": [
       [
@@ -432,9 +432,9 @@
     "app_text": "Daily Affirmations puts a fresh affirmation on your Home Screen and Lock Screen with widgets, so a short, kind sentence is there every time you pick up your phone. Self Love, Confidence, Peace and Motivation are all free categories, and you can save your favorites to come back to.",
     "published": "2026-10-30",
     "related": [
+      "i-am-affirmations",
       "affirmations-for-motivation",
-      "do-affirmations-work",
-      "how-to-write-affirmations"
+      "do-affirmations-work"
     ],
     "faq": [
       [
@@ -714,9 +714,9 @@
     "app_text": "Self Love and Confidence are free categories in Daily Affirmations, with a fresh set every morning and a streak to keep you going. Premium adds Kindness and Resilience, up to 30 affirmations a day, and widgets that keep one kind sentence on your Home Screen.",
     "published": "2026-11-19",
     "related": [
+      "i-am-affirmations",
       "affirmations-for-women",
-      "self-love-affirmations",
-      "affirmations-for-confidence"
+      "self-love-affirmations"
     ],
     "faq": [
       [
@@ -900,6 +900,46 @@
       [
         "How long does it take for a new beginning to feel normal?",
         "It varies, but many changes take a few months to feel familiar. Feeling unsettled at first is normal and doesn't mean you made the wrong choice."
+      ]
+    ]
+  },
+  {
+    "slug": "i-am-affirmations",
+    "keyword": "i am affirmations",
+    "title": "I Am Affirmations: 50 Powerful Phrases and How to Make Them Feel True",
+    "h1": "\"I am\" affirmations: 50 powerful phrases and how to make them feel true",
+    "description": "50 \"I am\" affirmations for confidence, self-worth, calm, strength and growth, why \"I am\" statements work, and 3 ways to soften them when they feel too big.",
+    "lead": "\"I am\" affirmations describe who you are, which makes them some of the most powerful sentences you can say to yourself. Here are 50 for confidence, worth, calm, strength and growth, plus 3 simple ways to soften them when they don't feel true yet.",
+    "card": "50 phrases for confidence, worth, calm and strength, and how to soften them.",
+    "image": "img/v2-02-swipe.jpg",
+    "image_alt": "Swiping through affirmations in Daily Affirmations",
+    "app_text": "Daily Affirmations brings a fresh set every morning, with free categories like Self Love, Confidence, Peace and Growth. Premium adds Resilience and Kindness, up to 30 affirmations a day, and widgets that keep one \"I am\" on your Home Screen.",
+    "published": "2026-12-07",
+    "related": [
+      "short-positive-affirmations",
+      "how-to-write-affirmations",
+      "affirmations-for-self-esteem"
+    ],
+    "faq": [
+      [
+        "What are \"I am\" affirmations?",
+        "Short positive sentences that start with \"I am\", like \"I am calm\" or \"I am enough\". They describe a quality as part of who you are, in the present tense."
+      ],
+      [
+        "Why are \"I am\" affirmations so powerful?",
+        "They speak to identity. People tend to act in line with how they see themselves, so a believable \"I am\" statement can make matching actions feel more natural."
+      ],
+      [
+        "What if an \"I am\" affirmation feels like a lie?",
+        "Soften it. Add \"learning to\", \"becoming\" or \"open to\": \"I am learning to be confident\" is easier to believe than \"I am confident\", and it still points in the right direction."
+      ],
+      [
+        "What are good \"I am\" affirmations to start with?",
+        "Try \"I am doing my best\", \"I am safe in this moment\" or \"I am a work in progress, and I'm proud of it\". Choose the ones that give you a small sense of \"yes\"."
+      ],
+      [
+        "How many \"I am\" affirmations should I say a day?",
+        "One or two is enough. Repeating the same few every day works better than reading a long list once."
       ]
     ]
   }
