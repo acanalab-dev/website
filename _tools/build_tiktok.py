@@ -43,9 +43,11 @@ DARK = [t for t in THEMES if t["text"].lower() == "#ffffff" and t["dim"] >= 0.1]
 SLIDES = 5
 TOPICS = json.loads((ROOT / "_tools" / "tiktok" / "angles.json").read_text())["topics"]
 ROTATION = ["relatable", "reframe", "pain", "curiosity", "reframe", "question"]
-TWO_A_DAY_FROM = "2026-12-12"  # week one at 1 a day, then 2 a day (Jurica, 2026-12-05)
+TWO_A_DAY_FROM = "2026-12-08"  # 2 a day (Jurica posts twice a day since 2026-12-08)
 REFRAME_HOOKS = ["things I stopped saying to myself", "what I say to myself instead now",
-                 "5 thoughts I replaced and it changed everything", "stop saying these to yourself. say this instead"]
+                 "5 thoughts I replaced and it changed everything", "stop saying these to yourself. say this instead",
+                 "my self-talk glow up in 5 sentences", "if you say any of these to yourself, read this",
+                 "the 5 sentences I had to unlearn", "say this instead of that"]
 SUBS = {"relatable": "save this for later", "pain": "read till the end", "curiosity": "swipe slowly",
         "question": "screenshot your favorite", "reframe": "what to say instead"}
 QUESTIONS = {
@@ -130,18 +132,21 @@ def content_for(topic, angle, state, seed):
 
 def choose_hook(topic, angle, state):
     if angle == "reframe":
-        n = sum(1 for p in state if p.get("angle") == "reframe")
-        return REFRAME_HOOKS[n % len(REFRAME_HOOKS)]
+        count = {h: sum(1 for p in state if p.get("hook") == h) for h in REFRAME_HOOKS}
+        return min(REFRAME_HOOKS, key=lambda h: (count[h], REFRAME_HOOKS.index(h)))
     options = TOPICS[topic]["hooks"].get(angle) or TOPICS[topic]["hooks"]["relatable"]
     count = {h: sum(1 for p in state if p.get("hook") == h) for h in options}
     return min(options, key=lambda h: (count[h], options.index(h)))
 
 
 def make_post(pid, date, state):
-    ordered = sorted(state, key=lambda p: (p["date"], pid_of(p)))
-    last = {topic_of(p): i for i, p in enumerate(ordered)}
-    prev = topic_of(ordered[-1]) if ordered else None
-    topics = sorted(TOPICS, key=lambda t: (last.get(t, -1), list(TOPICS).index(t)))
+    # Least recently created topic first; never the topic of a post on the same or a neighboring day.
+    last = {topic_of(p): i for i, p in enumerate(state)}
+    d = dt.date.fromisoformat(date)
+    near = {(d + dt.timedelta(days=k)).isoformat() for k in (-1, 0, 1)}
+    blocked = {topic_of(p) for p in state if p["date"] in near}
+    topics = sorted(TOPICS, key=lambda t: (t in blocked, last.get(t, -1), list(TOPICS).index(t)))
+    prev = None
     want = ROTATION[len(state) % len(ROTATION)]
     for angle in dict.fromkeys([want, "relatable"]):
         for topic in topics:
