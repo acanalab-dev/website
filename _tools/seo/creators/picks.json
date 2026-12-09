@@ -91,5 +91,17 @@
       "related: revenue-streams, how-much-money, passive-income",
       "/guides/ (hub)"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "keyword": "passive income for coaches",
+    "slug": "passive-income-for-coaches",
+    "source": "backlog",
+    "note": "GSC: only homepage rows (10 impressions)",
+    "links_from": [
+      "/guides/revenue-streams-for-creators/ (coaching item)",
+      "related: passive-income, revenue-streams, digital-products",
+      "/guides/ (hub)"
+    ]
   }
 ]
