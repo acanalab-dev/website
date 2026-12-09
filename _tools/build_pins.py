@@ -76,7 +76,8 @@ def card_theme(pin_id):
     import hashlib
     return CARD_THEMES[int(hashlib.md5(pin_id.encode()).hexdigest(), 16) % len(CARD_THEMES)]
 # Pins can't get comments via RSS or the API, so new pins carry the app link in the description.
-APP_LINE = " Download our iOS app: https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8"
+APP_STORE = "https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8"
+APP_LINE = f" Download our iOS app: {APP_STORE}"
 
 
 def with_app(desc):
@@ -113,11 +114,11 @@ def pins_for(g, index):
     quotes = spread(rest, 2)
     head, _, sub = g["title"].partition(":")
     count = len(items)
-    link = f"{SITE}/dailyaffirmationsapp/guides/{slug}/?utm_source=pinterest&utm_medium=social&utm_campaign=pins"
+    link = APP_STORE  # since 2026-12-09 pins open the App Store directly (Jurica's call)
     theme = lambda k: THEMES[(index + k) % len(THEMES)]
     pins = [{
         "id": f"{slug}-list", "slug": slug, "board": board, "kind": "list", "theme": theme(0),
-        "kicker": sub.strip(), "title": head.strip(), "items": listed, "cta": f"Read all {count}",
+        "kicker": sub.strip(), "title": head.strip(), "items": listed, "cta": "Get the free app",
         "pin_title": (f"{head.strip()}: {sub.strip()}" if sub.strip() else head.strip())[:100],
         "description": f"{g['description']} Save this list and read all {count} in the free guide.",
         "link": link,
@@ -269,7 +270,7 @@ def refresh_pins(guides, state, n):
         head, _, sub = g["title"].partition(":")
         head = head.strip()
         count = len(items)
-        link = f"{SITE}/dailyaffirmationsapp/guides/{slug}/?utm_source=pinterest&utm_medium=social&utm_campaign=pins"
+        link = APP_STORE  # since 2026-12-09 pins open the App Store directly (Jurica's call)
         kind = kinds[len(out) % len(kinds)]
         short = [t for t in items if t not in used and len(t) <= 46]
         if kind == "list" and len(short) < 5:
@@ -280,7 +281,7 @@ def refresh_pins(guides, state, n):
             off = (count_pins * 3) % len(short)
             listed = spread(short[off:] + short[:off], 5)
             p = {"id": pid, "slug": slug, "board": board, "kind": "list", "theme": THEMES[(i + k) % len(THEMES)],
-                 "kicker": "5 to save for today", "title": head, "items": listed, "cta": f"Read all {count}",
+                 "kicker": "5 to save for today", "title": head, "items": listed, "cta": "Get the free app",
                  "pin_title": f"{head}: {listed[0]}"[:100],
                  "description": (f"{head} to save: {' '.join(listed[:3])} Read all {count} in the free guide.")[:500],
                  "link": link}
@@ -374,7 +375,10 @@ def main():
         now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0, second=0, minute=0, tzinfo=None)
         for n, p in enumerate(order):
             p["publish"] = (now - dt.timedelta(hours=len(order) - n)).isoformat()
-            p["description"] = with_app(p["description"])
+            p["description"] = with_app(re.sub(r" (Find \d+ more .*? in our|Read all \d+ in the) free guide\.$",
+                                               " Find more like this in the free Daily Affirmations app.",
+                                               p["description"]))
+            p["link"] = APP_STORE
             state.append({k: p[k] for k in ("id", "slug", "board", "kind", "publish", "pin_title", "description", "link")}
                          | {k: p[k] for k in ("text", "items") if args.refresh and k in p} | {"via": "rss"})
         write_feeds(state)
