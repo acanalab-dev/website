@@ -66,6 +66,7 @@ GUIDES = {
     "affirmations-for-motivation": ("Confidence and Success Affirmations", "Motivation affirmation"),
     "affirmations-for-new-beginnings": ("Affirmations for Healing", "Fresh start affirmation"),
     "i-am-affirmations": ("Short Positive Affirmations", "I am affirmation"),
+    "affirmations-for-students": ("Confidence and Success Affirmations", "Student affirmation"),
 }
 THEMES = ["night", "brand", "blush"]
 # Quote pins use the app's own card themes (photos and textures), picked by pin id.

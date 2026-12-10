@@ -120,9 +120,9 @@
     "app_text": "Daily Affirmations brings you a fresh set every day, so calming words become familiar before you need them. Peace is a free category, Anxiety Relief is part of Premium, and a Home Screen widget keeps one steady sentence in sight all day.",
     "published": "2026-10-22",
     "related": [
+      "affirmations-for-students",
       "affirmations-for-stress",
-      "affirmations-for-healing",
-      "affirmations-for-sleep"
+      "affirmations-for-healing"
     ],
     "faq": [
       [
@@ -156,9 +156,9 @@
     "app_text": "Confidence is one of the free categories in Daily Affirmations. Get a fresh set every day, save the ones that feel true as favorites, and watch your streak grow as the habit builds.",
     "published": "2026-10-23",
     "related": [
+      "affirmations-for-students",
       "affirmations-for-women",
-      "affirmations-for-self-esteem",
-      "affirmations-for-success"
+      "affirmations-for-self-esteem"
     ],
     "faq": [
       [
@@ -312,9 +312,9 @@
     "app_text": "Daily Affirmations is made for grown-ups, but it's a handy source for parents and teachers. Save the affirmations that suit your family as favorites, share them as cards, and keep a daily habit of your own so your kids see you do it too.",
     "published": "2026-10-27",
     "related": [
+      "affirmations-for-students",
       "affirmations-for-sleep",
-      "self-love-affirmations",
-      "affirmations-for-confidence"
+      "self-love-affirmations"
     ],
     "faq": [
       [
@@ -940,6 +940,46 @@
       [
         "How many \"I am\" affirmations should I say a day?",
         "One or two is enough. Repeating the same few every day works better than reading a long list once."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-students",
+    "keyword": "affirmations for students",
+    "title": "Affirmations for Students: 50 Phrases for Studying, Exams and Stress",
+    "h1": "Affirmations for students: 50 phrases for studying, exams and stress",
+    "description": "50 affirmations for students: for studying, exams, bad grades, belonging and avoiding burnout, plus a 3-minute study routine that turns an affirmation into a focus cue.",
+    "lead": "Deadlines, exams and comparing grades can make the voice in your head harsh. These 50 affirmations for students help you start studying, stay calm in exams, bounce back from a bad grade and avoid burnout, plus a simple 3-minute study routine.",
+    "card": "50 phrases for studying, exams, bad grades and avoiding burnout.",
+    "image": "img/v2-06-favorites.jpg",
+    "image_alt": "Saved favorite affirmations in Daily Affirmations",
+    "app_text": "Daily Affirmations brings a fresh set every morning, with free categories like Confidence, Growth, Motivation and Peace. Premium adds Focus and Anxiety Relief, up to 30 affirmations a day, and widgets that keep one on your Home Screen while you study.",
+    "published": "2026-12-10",
+    "related": [
+      "affirmations-for-confidence",
+      "affirmations-for-anxiety",
+      "affirmations-for-motivation"
+    ],
+    "faq": [
+      [
+        "What are good affirmations for students?",
+        "Short, believable phrases tied to real moments, like \"I can learn anything if I break it into small steps\" before studying or \"I know more than I think I do\" before an exam."
+      ],
+      [
+        "Do affirmations help with exams?",
+        "They can help you stay calmer and start revising sooner, which supports better preparation. They don't replace studying, but they make it easier to begin and keep going."
+      ],
+      [
+        "What should I tell myself after a bad grade?",
+        "Try \"A bad grade is feedback, not a verdict on me\" or \"I can learn from this and do better next time\". Then look at what went wrong and ask for help where needed."
+      ],
+      [
+        "When should students say affirmations?",
+        "Right before studying, the night before or the morning of an exam, and whenever you notice harsh self-talk. Tying one to the start of each study session turns it into a focus cue."
+      ],
+      [
+        "Can affirmations help with study burnout?",
+        "They can remind you that rest and sleep are part of learning. If stress feels unmanageable, talk to a friend, a tutor or your school's wellbeing service."
       ]
     ]
   }
