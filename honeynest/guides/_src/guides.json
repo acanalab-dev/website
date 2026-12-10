@@ -13,6 +13,7 @@
   "app_text": "HoneyNest lets you both log shared expenses from your own iPhones, note who paid, and keep Home, Lifestyle and Personal spending apart. It shows how much each of you spent and the difference, so settling up takes one look. It's free; Premium adds your complete expense history.",
   "published": "2026-10-23",
   "related": [
+   "splitting-costs-in-a-blended-family",
    "splitting-holiday-and-gift-costs-as-a-couple",
    "how-to-split-costs-for-a-shared-car",
    "splitting-pet-costs-as-a-couple",
@@ -113,6 +114,7 @@
   "app_text": "HoneyNest helps you start your shared home organized: set rent and bills up as recurring expenses, log the extras as you go, and see who paid what each month. Invite your partner with a QR code so you both see the same numbers. It's free; Premium adds your complete expense history.",
   "published": "2026-10-23",
   "related": [
+   "splitting-costs-in-a-blended-family",
    "fair-way-to-split-household-chores-and-costs",
    "how-to-talk-about-money-with-your-partner",
    "how-to-split-rent-with-your-partner",
@@ -824,6 +826,7 @@
   "app_text": "HoneyNest shows who paid each shared cost, each partner's total, percentage and the difference for the period you pick, so you can see at a glance how close you are to the split you agreed. Its split setting is 50/50, so if you split by income, compare the percentages it shows with your agreed shares yourself. You both add costs from your own iPhones. It's free; Premium adds your complete expense history.",
   "published": "2026-11-10",
   "related": [
+   "splitting-costs-in-a-blended-family",
    "who-pays-on-dates",
    "splitting-costs-during-parental-leave",
    "proportional-bill-splitting-by-income",
@@ -1344,6 +1347,47 @@
    [
     "How do we handle bulk buys?",
     "Log them when you buy them and look at a few months together, since big packs make some months look expensive and others look free."
+   ]
+  ],
+  "image_size": [
+   600,
+   1298
+  ]
+ },
+ {
+  "slug": "splitting-costs-in-a-blended-family",
+  "ct": "blended-family",
+  "keyword": "splitting costs in a blended family",
+  "title": "Splitting Costs in a Blended Family: A Fair Plan for Couples",
+  "h1": "Splitting costs in a blended family",
+  "description": "How couples in a blended family can split costs: separate the shared home from each child's costs, compare three ways to split, and agree on family time, with a worked example.",
+  "lead": "When one or both of you bring children from an earlier relationship, a couple's usual split often stops fitting. Here's how to separate the shared home from each child's costs, compare three ways to split, and agree on family time, with a worked example.",
+  "card": "Shared home, each child's costs and family time.",
+  "image": "img/05-track.jpg",
+  "image_alt": "HoneyNest tracking who paid for shared expenses",
+  "app_text": "HoneyNest keeps your shared home costs in its Home tab and family outings in its Lifestyle tab, while its Personal tab holds costs you cover alone, like your own children's activities, privately on your phone. It has a Childcare expense type, either of you logs costs from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
+  "published": "2026-12-10",
+  "related": [
+   "splitting-costs-when-one-partner-earns-much-more",
+   "how-to-split-expenses-as-a-couple",
+   "moving-in-together-finances-checklist"
+  ],
+  "faq": [
+   [
+    "How do blended families split costs?",
+    "Many split the shared home 50/50 or by income and let each parent cover their own children's costs. Others pool everything by income, or share the home and family time and keep each child's personal costs with their parent."
+   ],
+   [
+    "Should a step-parent pay for their partner's children?",
+    "There's no rule. Some couples pool everything, others keep children's costs with each parent. What matters is that you agree it openly rather than assume."
+   ],
+   [
+    "How do we count children who only stay some of the time?",
+    "Estimate each child separately. A child who stays every other weekend usually adds much less to the home than one who lives with you full-time."
+   ],
+   [
+    "Does this guide cover child support?",
+    "No. Money paid between former partners depends on your country and your own agreement. For your budget, look at what's left for each parent to cover after it."
    ]
   ],
   "image_size": [
