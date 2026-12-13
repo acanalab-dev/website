@@ -47,7 +47,8 @@ TWO_A_DAY_FROM = "2026-12-08"  # 2 a day (Jurica posts twice a day since 2026-12
 REFRAME_HOOKS = ["things I stopped saying to myself", "what I say to myself instead now",
                  "5 thoughts I replaced and it changed everything", "stop saying these to yourself. say this instead",
                  "my self-talk glow up in 5 sentences", "if you say any of these to yourself, read this",
-                 "the 5 sentences I had to unlearn", "say this instead of that"]
+                 "the 5 sentences I had to unlearn", "say this instead of that",
+                 "5 thoughts that kept me small, and what I say now", "the way you talk to yourself matters. try this"]
 SUBS = {"relatable": "save this for later", "pain": "read till the end", "curiosity": "swipe slowly",
         "question": "screenshot your favorite", "reframe": "what to say instead"}
 QUESTIONS = {
