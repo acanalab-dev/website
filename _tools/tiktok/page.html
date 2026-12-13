@@ -30,10 +30,10 @@ button.alt { background:transparent; color:var(--brand); box-shadow: inset 0 0 0
 details { margin-top: 26px; color:var(--mute); font-size:14px; } details li { margin: 4px 0; }
 </style></head><body><main>
 <h1>TikTok posts</h1>
-<p class="lead">Two carousels a day. Post around <b>15:00</b> and <b>21:00</b> Zagreb time. Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post. Then tap <b>Copy comment</b>, comment it on your post and pin it (long-press › Pin). On a laptop, <b>Download images</b> gives you all 7 slides in one zip for TikTok Studio.</p>
+<p class="lead">Two carousels a day. Post around <b>20:00</b> and <b>23:30</b> Zagreb time (lunch and late afternoon in the US). Or schedule the second one for 02:00 in TikTok Studio on a laptop (8 pm New York). Skip any that feel weak. On your phone: tap <b>Save slides</b> (then "Save Images"), tap <b>Copy caption</b>, then in TikTok tap + › Photo, pick the 7 slides in order, add a trending sound, paste the caption and post. Then tap <b>Copy comment</b>, comment it on your post and pin it (long-press › Pin). On a laptop, <b>Download images</b> gives you all 7 slides in one zip for TikTok Studio.</p>
 <div id="posts"></div>
 <details><summary>Tips</summary><ul>
-<li>15:00 and 21:00 Zagreb time are morning and lunch on the US East Coast. Keep posts at least a few hours apart.</li>
+<li>20:00 and 23:30 Zagreb time are 14:00 and 17:30 in New York. Keep posts at least a few hours apart.</li>
 <li>Every few days, open one of your posts and check the Add to Story button is there. If it is missing, report it through Settings › Report a problem with a screenshot.</li>
 <li>Scroll the For You feed for 5 to 10 minutes a day and like or save affirmation and self-care posts.</li>
 <li>Every week or so, send Claude a screenshot of your TikTok analytics (views per post), so the hooks that work get used more.</li>
@@ -73,7 +73,7 @@ const slots = {}; POSTS.forEach(p => slots[p.date] = (slots[p.date] || 0) + 1);
 list.forEach(p => {
   const k = key(p), s = document.createElement("section");
   s.className = "post" + (p.date === today ? " today" : "") + (done[k] ? " done" : "") + (skip[k] ? " skip" : "");
-  const when = slots[p.date] > 1 ? (p.slot === 2 ? " · 21:00" : " · 15:00") : "";
+  const when = slots[p.date] > 1 ? (p.slot === 2 ? " · 23:30" : " · 20:00") : "";
   const label = done[k] ? "Posted" : skip[k] ? "Skipped" : p.date === today ? "Today" : p.date < today ? "Past" : "Upcoming";
   s.innerHTML = `<div class="head"><h2>${fmt(p.date)}${when} · ${p.hook}</h2><span class="tag">${label}</span></div>
     <div class="strip">${p.slides.map((u, i) => `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="Slide ${i + 1}"></a>`).join("")}</div>

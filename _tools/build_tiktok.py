@@ -42,7 +42,14 @@ THEMES = json.loads((ROOT / "_tools" / "pins" / "themes" / "themes.json").read_t
 DARK = [t for t in THEMES if t["text"].lower() == "#ffffff" and t["dim"] >= 0.1]
 SLIDES = 5
 TOPICS = json.loads((ROOT / "_tools" / "tiktok" / "angles.json").read_text())["topics"]
-ROTATION = ["relatable", "reframe", "pain", "curiosity", "reframe", "question"]
+# Week 1 analytics (2026-12-13): list posts with curiosity/relatable/pain/question hooks got 250-514 views,
+# before/after reframes 80-173, so reframes are now 1 in 8.
+ROTATION = ["curiosity", "relatable", "pain", "question", "curiosity", "relatable", "reframe", "question"]
+# Night content won (top post: sleep; top search: "night affirmation before bed"), so the evening post
+# (slot 2) picks a night topic first when one is free.
+NIGHT = ["sleep", "anxiety", "hard-days"]
+# Warm, colourful photo covers beat grey/black-and-white ones (top 5 covers: lavender, mist, blossoms).
+COVER_IDS = ["lavenderSunset", "mistyField", "vintageBloom", "pastelPeaks", "milkyWay", "blueHour", "starlight"]
 TWO_A_DAY_FROM = "2026-12-08"  # 2 a day (Jurica posts twice a day since 2026-12-08)
 REFRAME_HOOKS = ["things I stopped saying to myself", "what I say to myself instead now",
                  "5 thoughts I replaced and it changed everything", "stop saying these to yourself. say this instead",
@@ -146,7 +153,8 @@ def make_post(pid, date, state):
     d = dt.date.fromisoformat(date)
     near = {(d + dt.timedelta(days=k)).isoformat() for k in (-1, 0, 1)}
     blocked = {topic_of(p) for p in state if p["date"] in near}
-    topics = sorted(TOPICS, key=lambda t: (t in blocked, last.get(t, -1), list(TOPICS).index(t)))
+    evening = pid.endswith("-2")
+    topics = sorted(TOPICS, key=lambda t: (t in blocked, not (evening and t in NIGHT), last.get(t, -1), list(TOPICS).index(t)))
     prev = None
     want = ROTATION[len(state) % len(ROTATION)]
     for angle in dict.fromkeys([want, "relatable"]):
@@ -172,7 +180,9 @@ def render(post):
     d.mkdir(parents=True, exist_ok=True)
     seed = post["id"] + post["topic"]
     h = int(hashlib.md5(seed.encode()).hexdigest(), 16)
-    cover_bg = DARK[h % len(DARK)]
+    covers = [next(t for t in THEMES if t["id"] == i) for i in COVER_IDS]
+    n = dt.date.fromisoformat(post["date"]).toordinal() * 2 + (1 if post["id"].endswith("-2") else 0)
+    cover_bg = covers[(n * 3) % len(covers)]  # steps through every cover, two posts a day never share one
     lock_bg = DARK[(h // 7) % len(DARK)]
     if lock_bg == cover_bg:
         lock_bg = DARK[(DARK.index(cover_bg) + 1) % len(DARK)]
