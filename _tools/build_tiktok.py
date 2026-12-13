@@ -42,9 +42,10 @@ THEMES = json.loads((ROOT / "_tools" / "pins" / "themes" / "themes.json").read_t
 DARK = [t for t in THEMES if t["text"].lower() == "#ffffff" and t["dim"] >= 0.1]
 SLIDES = 5
 TOPICS = json.loads((ROOT / "_tools" / "tiktok" / "angles.json").read_text())["topics"]
-# Week 1 analytics (2026-12-13): list posts with curiosity/relatable/pain/question hooks got 250-514 views,
-# before/after reframes 80-173, so reframes are now 1 in 8.
-ROTATION = ["curiosity", "relatable", "pain", "question", "curiosity", "relatable", "reframe", "question"]
+# Week 1 analytics (2026-12-13): list posts got the most views (250-514), but before/after reframes got the
+# best like rate (up to 7.5% vs ~1%); their low views came with grey covers, which are no longer used.
+# So: 2 reframes in 8, the rest list posts.
+ROTATION = ["curiosity", "reframe", "relatable", "pain", "curiosity", "question", "reframe", "relatable"]
 # Night content won (top post: sleep; top search: "night affirmation before bed"), so the evening post
 # (slot 2) picks a night topic first when one is free.
 NIGHT = ["sleep", "anxiety", "hard-days"]
@@ -56,8 +57,8 @@ REFRAME_HOOKS = ["things I stopped saying to myself", "what I say to myself inst
                  "my self-talk glow up in 5 sentences", "if you say any of these to yourself, read this",
                  "the 5 sentences I had to unlearn", "say this instead of that",
                  "5 thoughts that kept me small, and what I say now", "the way you talk to yourself matters. try this"]
-SUBS = {"relatable": "save this for later", "pain": "read till the end", "curiosity": "swipe slowly",
-        "question": "screenshot your favorite", "reframe": "what to say instead"}
+SUBS = {"relatable": "comment the one you needed", "pain": "read till the end", "curiosity": "save this for later",
+        "question": "comment your number", "reframe": "which one do you say?"}
 QUESTIONS = {
     "relatable": "Which one hit you the hardest? Tell me the number.",
     "pain": "Which one do you need to hear the most right now?",
