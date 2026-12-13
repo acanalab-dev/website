@@ -8,7 +8,9 @@ var PROVIDER_TOKEN = "128486213";
 (function () {
   document.querySelectorAll("a.store").forEach(function (link) {
     if (!APP_STORE_URL) { link.addEventListener("click", function (e) { e.preventDefault(); }); return; }
-    var ct = link.getAttribute("data-ct");
+    // A ?ct= in the page URL (e.g. pins link to /dailyaffirmationsapp/?ct=pinterest) wins over data-ct.
+    var q = (location.search.match(/[?&]ct=([a-z0-9-]{1,30})(&|$)/) || [])[1];
+    var ct = q || link.getAttribute("data-ct");
     link.href = PROVIDER_TOKEN && ct
       ? APP_STORE_URL + "?pt=" + encodeURIComponent(PROVIDER_TOKEN) + "&ct=" + encodeURIComponent(ct) + "&mt=8"
       : APP_STORE_URL;

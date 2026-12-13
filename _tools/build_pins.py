@@ -79,6 +79,10 @@ def card_theme(pin_id):
 # Pins can't get comments via RSS or the API, so new pins carry the app link in the description.
 APP_STORE = "https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8"
 APP_LINE = f" Download our iOS app: {APP_STORE}"
+# Pin destination. Pinterest RSS auto-publish skips items whose link is off the claimed domain
+# (pins linking straight to apps.apple.com stopped publishing on 2026-12-09), so pins open the
+# app page, whose App Store badge picks up ct=pinterest from the URL (see store.js).
+PIN_LINK = f"{SITE}/dailyaffirmationsapp/?ct=pinterest&utm_source=pinterest&utm_medium=social&utm_campaign=pins"
 
 
 def with_app(desc):
@@ -115,7 +119,7 @@ def pins_for(g, index):
     quotes = spread(rest, 2)
     head, _, sub = g["title"].partition(":")
     count = len(items)
-    link = APP_STORE  # since 2026-12-09 pins open the App Store directly (Jurica's call)
+    link = PIN_LINK
     theme = lambda k: THEMES[(index + k) % len(THEMES)]
     pins = [{
         "id": f"{slug}-list", "slug": slug, "board": board, "kind": "list", "theme": theme(0),
@@ -271,7 +275,7 @@ def refresh_pins(guides, state, n):
         head, _, sub = g["title"].partition(":")
         head = head.strip()
         count = len(items)
-        link = APP_STORE  # since 2026-12-09 pins open the App Store directly (Jurica's call)
+        link = PIN_LINK
         kind = kinds[len(out) % len(kinds)]
         short = [t for t in items if t not in used and len(t) <= 46]
         if kind == "list" and len(short) < 5:
@@ -379,7 +383,7 @@ def main():
             p["description"] = with_app(re.sub(r" (Find \d+ more .*? in our|Read all \d+ in the) free guide\.$",
                                                " Find more like this in the free Daily Affirmations app.",
                                                p["description"]))
-            p["link"] = APP_STORE
+            p["link"] = PIN_LINK
             state.append({k: p[k] for k in ("id", "slug", "board", "kind", "publish", "pin_title", "description", "link")}
                          | {k: p[k] for k in ("text", "items") if args.refresh and k in p} | {"via": "rss"})
         write_feeds(state)
