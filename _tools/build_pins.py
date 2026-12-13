@@ -68,7 +68,7 @@ GUIDES = {
     "i-am-affirmations": ("Short Positive Affirmations", "I am affirmation"),
     "affirmations-for-students": ("Confidence and Success Affirmations", "Student affirmation"),
 }
-THEMES = ["night", "brand", "blush"]
+THEMES = ["blush", "brand", "blush"]  # list pins; "night" dropped 2026-12-13 (low saves)
 # From Pinterest analytics 2026-10-14..12-13 (saves per impression by board): Self Love 3.4% and
 # half of all impressions, Kids 3.9%, Short Positive 3.7%; Anxiety/Stress, Healing, Work, Sleep
 # and Confidence well under 2%. --refresh favours the strong boards.
@@ -76,11 +76,14 @@ BOOST = {"Self Love Affirmations": 6, "Affirmations for Kids": 3, "Short Positiv
          "Morning Affirmations": 1, "Gratitude Affirmations": 1}
 # Quote pins use the app's own card themes (photos and textures), picked by pin id.
 CARD_THEMES = json.loads((ROOT / "_tools" / "pins" / "themes" / "themes.json").read_text())
+# Pinterest top pins (2026-12-13) are all soft, light backgrounds with dark text (pink clouds,
+# watercolor, paper, sand); dark photos with white text rarely get saved. New quote pins use these.
+LIGHT_THEMES = [t for t in CARD_THEMES if t["text"].lower() != "#ffffff"]
 
 
 def card_theme(pin_id):
     import hashlib
-    return CARD_THEMES[int(hashlib.md5(pin_id.encode()).hexdigest(), 16) % len(CARD_THEMES)]
+    return LIGHT_THEMES[int(hashlib.md5(pin_id.encode()).hexdigest(), 16) % len(LIGHT_THEMES)]
 # Pins can't get comments via RSS or the API, so new pins carry the app link in the description.
 APP_STORE = "https://apps.apple.com/app/apple-store/id6809586170?pt=128486213&ct=pinterest&mt=8"
 APP_LINE = f" Download our iOS app: {APP_STORE}"
@@ -263,7 +266,9 @@ def refresh_pins(guides, state, n):
     # Boards that earn saves get picked sooner: their guides count as pinned BOOST days earlier.
     shift = lambda c: (dt.datetime.fromisoformat(c[0][:19]) - dt.timedelta(days=BOOST.get(GUIDES[c[3]["slug"]][0], 0)))
     cands.sort(key=lambda c: (shift(c), c[1]))
-    kinds = ["quote", "list", "quote"]
+    # Quote pins save at 4-5%, list pins about 3%: a list pin only every other run.
+    runs = sum(1 for p in state if p.get("via") == "rss") // 3
+    kinds = ["quote", "list", "quote"] if runs % 2 else ["quote", "quote", "quote"]
     # Every quote already pinned (any guide), so a new quote isn't a reworded twin of an old one.
     seen = [p["text"] for p in state if p.get("text")] + [p["pin_title"].rsplit(" | ", 1)[0]
             for p in state if p["kind"] == "quote" and not p.get("text") and " | " in p.get("pin_title", "")]
@@ -314,9 +319,9 @@ def refresh_pins(guides, state, n):
             seen.append(p["text"])
             # No two quote pins of one run on the same background.
             bgs = [q["bg"]["id"] for q in out if q.get("bg")]
-            start = CARD_THEMES.index(card_theme(p["id"]))
-            p["bg"] = next(CARD_THEMES[(start + j) % len(CARD_THEMES)] for j in range(len(CARD_THEMES))
-                           if CARD_THEMES[(start + j) % len(CARD_THEMES)]["id"] not in bgs)
+            start = LIGHT_THEMES.index(card_theme(p["id"]))
+            p["bg"] = next(LIGHT_THEMES[(start + j) % len(LIGHT_THEMES)] for j in range(len(LIGHT_THEMES))
+                           if LIGHT_THEMES[(start + j) % len(LIGHT_THEMES)]["id"] not in bgs)
         out.append(p)
     return out
 
