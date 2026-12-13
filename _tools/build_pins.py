@@ -69,6 +69,11 @@ GUIDES = {
     "affirmations-for-students": ("Confidence and Success Affirmations", "Student affirmation"),
 }
 THEMES = ["night", "brand", "blush"]
+# From Pinterest analytics 2026-10-14..12-13 (saves per impression by board): Self Love 3.4% and
+# half of all impressions, Kids 3.9%, Short Positive 3.7%; Anxiety/Stress, Healing, Work, Sleep
+# and Confidence well under 2%. --refresh favours the strong boards.
+BOOST = {"Self Love Affirmations": 6, "Affirmations for Kids": 3, "Short Positive Affirmations": 3,
+         "Morning Affirmations": 1, "Gratitude Affirmations": 1}
 # Quote pins use the app's own card themes (photos and textures), picked by pin id.
 CARD_THEMES = json.loads((ROOT / "_tools" / "pins" / "themes" / "themes.json").read_text())
 
@@ -255,7 +260,9 @@ def refresh_pins(guides, state, n):
         last[p["slug"]] = max(last.get(p["slug"], ""), p["publish"])
     cands = [(last[g["slug"]], sum(p["slug"] == g["slug"] for p in state), i, g)
              for i, g in enumerate(guides) if g["slug"] in GUIDES and g["slug"] in last]
-    cands.sort(key=lambda c: (c[0], c[1]))
+    # Boards that earn saves get picked sooner: their guides count as pinned BOOST days earlier.
+    shift = lambda c: (dt.datetime.fromisoformat(c[0][:19]) - dt.timedelta(days=BOOST.get(GUIDES[c[3]["slug"]][0], 0)))
+    cands.sort(key=lambda c: (shift(c), c[1]))
     kinds = ["quote", "list", "quote"]
     # Every quote already pinned (any guide), so a new quote isn't a reworded twin of an old one.
     seen = [p["text"] for p in state if p.get("text")] + [p["pin_title"].rsplit(" | ", 1)[0]
