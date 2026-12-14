@@ -67,6 +67,7 @@ GUIDES = {
     "affirmations-for-new-beginnings": ("Affirmations for Healing", "Fresh start affirmation"),
     "i-am-affirmations": ("Short Positive Affirmations", "I am affirmation"),
     "affirmations-for-students": ("Confidence and Success Affirmations", "Student affirmation"),
+    "affirmations-for-focus": ("Affirmations for Work", "Focus affirmation"),
 }
 THEMES = ["blush", "brand", "blush"]  # list pins; "night" dropped 2026-12-13 (low saves)
 # From Pinterest analytics 2026-10-14..12-13 (saves per impression by board): Self Love 3.4% and

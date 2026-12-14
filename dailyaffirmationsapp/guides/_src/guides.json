@@ -272,9 +272,9 @@
     "app_text": "Daily Affirmations sends one gentle reminder a day at the time you pick, so you can set it for just before work. Motivation and Confidence are free categories, while Career and Focus are part of Premium. Save the ones that help as favorites and keep one in a widget between meetings.",
     "published": "2026-10-26",
     "related": [
+      "affirmations-for-focus",
       "money-affirmations",
-      "affirmations-for-stress",
-      "affirmations-for-success"
+      "affirmations-for-stress"
     ],
     "faq": [
       [
@@ -835,9 +835,9 @@
     "app_text": "Motivation is a free category in Daily Affirmations, with a fresh set every morning, a streak to keep you going and one gentle reminder at the time you choose. Premium adds Focus and Career, up to 30 affirmations a day, and Home Screen widgets.",
     "published": "2026-11-30",
     "related": [
+      "affirmations-for-focus",
       "affirmations-for-new-beginnings",
-      "affirmations-for-success",
-      "how-to-make-affirmations-a-habit"
+      "affirmations-for-success"
     ],
     "faq": [
       [
@@ -956,9 +956,9 @@
     "app_text": "Daily Affirmations brings a fresh set every morning, with free categories like Confidence, Growth, Motivation and Peace. Premium adds Focus and Anxiety Relief, up to 30 affirmations a day, and widgets that keep one on your Home Screen while you study.",
     "published": "2026-12-10",
     "related": [
+      "affirmations-for-focus",
       "affirmations-for-confidence",
-      "affirmations-for-anxiety",
-      "affirmations-for-motivation"
+      "affirmations-for-anxiety"
     ],
     "faq": [
       [
@@ -980,6 +980,46 @@
       [
         "Can affirmations help with study burnout?",
         "They can remind you that rest and sleep are part of learning. If stress feels unmanageable, talk to a friend, a tutor or your school's wellbeing service."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-focus",
+    "keyword": "affirmations for focus",
+    "title": "Affirmations for Focus: 50 Phrases for Deep Work and Distractions",
+    "h1": "Affirmations for focus: 50 phrases for deep work and distractions",
+    "description": "50 affirmations for focus: for starting deep work, handling distractions, calming a busy mind, studying and finishing what you start, plus a 30-minute focus session.",
+    "lead": "Phones, tabs and a busy mind make it hard to concentrate. These 50 affirmations for focus help you start deep work, come back after a distraction and finish what you started, plus a simple 30-minute focus session to try today.",
+    "card": "50 phrases for deep work, distractions, a busy mind and finishing.",
+    "image": "img/v2-03-widgets.jpg",
+    "image_alt": "Daily Affirmations widgets on an iPhone Home Screen",
+    "app_text": "Focus is a Premium category in Daily Affirmations, along with Career and Purpose, and Premium adds up to 30 affirmations a day and Home Screen widgets. Free categories like Motivation, Growth and Peace bring a fresh set every morning.",
+    "published": "2026-12-14",
+    "related": [
+      "affirmations-for-work",
+      "affirmations-for-students",
+      "affirmations-for-motivation"
+    ],
+    "faq": [
+      [
+        "What is a good affirmation for focus?",
+        "Something short you can say at the moment you need it, like \"Right now, I give this task my full attention\" or \"I gently bring my attention back\"."
+      ],
+      [
+        "Can affirmations improve concentration?",
+        "They can help you notice when your attention drifts and bring it back more quickly. They work best alongside fewer distractions, like your phone out of sight and notifications off."
+      ],
+      [
+        "When should I use focus affirmations?",
+        "At the start of a work session, when you catch yourself getting distracted, and near the end of a task to help you finish. Matching the phrase to the moment makes it more useful."
+      ],
+      [
+        "How do I stay focused when my mind is busy?",
+        "Write down what's on your mind so you can let it go, take a few slow breaths and pick one task. A phrase like \"The other tasks will still be there later\" helps."
+      ],
+      [
+        "What if I can never focus?",
+        "Everyone's attention wanders sometimes. If focus problems affect your daily life for a long time, talk to a doctor about possible causes such as sleep, stress or attention difficulties."
       ]
     ]
   }
