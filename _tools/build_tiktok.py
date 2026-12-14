@@ -188,20 +188,22 @@ def render(post):
     if lock_bg == cover_bg:
         lock_bg = DARK[(DARK.index(cover_bg) + 1) % len(DARK)]
     cards = [t for t in themes_for(seed, SLIDES + 2) if t not in (cover_bg, lock_bg)][:SLIDES]
-    jobs = [{"out": str(d / "1.jpg"), "kind": "cover", "bg": cover_bg, "hook": post["hook"], "sub": post["sub"]}]
+    jobs = [{"out": str(d / "1.jpg"), "kind": "cover", "bg": cover_bg, "hook": sentence_case(post["hook"]), "sub": sentence_case(post["sub"])}]
     items = post.get("reframes") or post["texts"]
     for i, (item, bg) in enumerate(zip(items, cards)):
         old, new = item if post.get("reframes") else (None, item)
-        new = new[0].upper() + new[1:]
+        new = sentence_case(new)
+        old = old and sentence_case(old)
         job = {"out": str(d / f"{i + 2}.jpg"), "n": i + 1, "of": SLIDES, "bg": bg, "text": new, "old": old,
                "kind": "reframe" if old else "card"}
         if i == 1:  # slide 3: the affirmation on a lock screen widget
             night = post["topic"] == "sleep" or re.search(r"\b(tonight|sleep|night|bed|dream)", new, re.I)
-            job.update(kind="lock", bg=lock_bg, time="22:41" if night else "7:41", bubble="this one lives on my lock screen now",
+            job.update(kind="lock", bg=lock_bg, time="22:41" if night else "7:41", bubble="This one lives on my lock screen now",
                        day=dt.date.fromisoformat(post["date"]).strftime("%A %-d %B"))
         jobs.append(job)
     jobs.append({"out": str(d / f"{SLIDES + 2}.jpg"), "kind": "cta",
                  "hook": "Get one like this every day", "sub": STORE_SUB, "pill": STORE_CTA})
+    check_case(jobs)
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(jobs, f)
     env = dict(os.environ, NODE_PATH=subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
@@ -210,6 +212,23 @@ def render(post):
     if r.returncode:
         sys.exit(f"render failed for {post['id']} (exit {r.returncode})")
     post["slides"] = [f"{SITE}/dailyaffirmationsapp/tiktok/{post['id']}/{i}.jpg" for i in range(1, SLIDES + 3)]
+
+
+def sentence_case(text):
+    """Text on the images (Jurica, 2026-12-14): every sentence starts with a capital letter and "i" is "I".
+    Hooks and reframes stay lowercase in angles.json (TikTok style for captions); the slides fix them here."""
+    text = re.sub(r"\bi\b", "I", text.strip())
+    text = re.sub(r"(^|[.!?]\s+)([a-z])", lambda m: m.group(1) + m.group(2).upper(), text)
+    return text
+
+
+def check_case(jobs):
+    """Fail the run if any image text has a sentence that starts with a lowercase letter."""
+    for j in jobs:
+        for k in ("hook", "sub", "text", "old", "bubble", "pill"):
+            t = j.get(k)
+            if t and (re.search(r"(^|[.!?]\s+)[a-z]", t) or re.search(r"\bi\b", t)):
+                sys.exit(f"CASE ERROR in {j['out']} ({k}): {t!r}")
 
 
 PAGE = (Path(__file__).resolve().parent / "tiktok" / "page.html")
@@ -230,8 +249,13 @@ def write_outputs(state):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7, help="make sure posts exist for today and the next N-1 days")
+    ap.add_argument("--rerender", nargs="*", default=[], help="render these existing post ids again (same text)")
     args = ap.parse_args()
     state = json.loads(STATE.read_text()) if STATE.exists() else []
+    for p in state:
+        if pid_of(p) in args.rerender:
+            render(p)
+            print(f"re-rendered {pid_of(p)}")
     have = {pid_of(p) for p in state}
     today = dt.datetime.now(ZoneInfo("Europe/Zagreb")).date()
     made = []
