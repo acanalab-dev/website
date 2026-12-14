@@ -75,6 +75,14 @@
     [
      "i don't deserve good things",
      "good things are allowed to happen to me"
+    ],
+    [
+     "i have to earn being liked",
+     "I'm worth liking as I am"
+    ],
+    [
+     "i'm too much",
+     "the right people won't find me too much"
     ]
    ]
   },
@@ -142,6 +150,22 @@
     [
      "i'll never feel normal again",
      "this feeling is a wave, not a forever"
+    ],
+    [
+     "i can't stop overthinking",
+     "I can notice a thought and let it pass"
+    ],
+    [
+     "everyone can tell i'm nervous",
+     "most people are thinking about themselves, not me"
+    ],
+    [
+     "i should be calmer by now",
+     "I'm allowed to go at my own pace"
+    ],
+    [
+     "i can't relax until everything is done",
+     "I can rest even with things left to do"
     ]
    ]
   },
@@ -161,13 +185,15 @@
     ],
     "pain": [
      "stop scrolling. read these 5 and put your phone down",
-     "stop going to bed thinking about everything you didn't do"
+     "stop going to bed thinking about everything you didn't do",
+     "stop replaying the whole day when you lie down"
     ],
     "curiosity": [
      "what I tell myself before I fall asleep",
      "5 sentences that make my nights quieter",
      "my 5-sentence wind-down before bed",
-     "5 things I tell my brain at midnight"
+     "5 things I tell my brain at midnight",
+     "5 things I tell myself when I can't fall asleep"
     ],
     "question": [
      "which one are you falling asleep to tonight?",
@@ -340,11 +366,13 @@
     ],
     "pain": [
      "stop telling yourself you should be over it by now",
-     "stop rushing your healing to make others comfortable"
+     "stop rushing your healing to make others comfortable",
+     "stop calling yourself weak for having a hard day"
     ],
     "curiosity": [
      "5 gentle things I tell myself on heavy days",
-     "what I needed to hear when I was starting over"
+     "what I needed to hear when I was starting over",
+     "3 sentences that got me through my worst week"
     ],
     "question": [
      "which one did you need today?",
@@ -442,12 +470,14 @@
     ],
     "pain": [
      "stop starting your day with other people's news",
-     "stop opening your inbox before you open your eyes"
+     "stop opening your inbox before you open your eyes",
+     "stop checking your phone before you check in with yourself"
     ],
     "curiosity": [
      "the 5 sentences I read before my coffee",
      "my 1-minute morning reset",
-     "5 things I say to myself before 8am"
+     "5 things I say to myself before 8am",
+     "the 5 sentences I say before I get out of bed"
     ],
     "question": [
      "which one are you starting tomorrow with?",
@@ -521,11 +551,13 @@
     ],
     "pain": [
      "stop waiting for 'one day' to feel grateful",
-     "stop saying 'i can't afford to think about money'"
+     "stop saying 'i can't afford to think about money'",
+     "stop thinking your life is only good when it's perfect"
     ],
     "curiosity": [
      "5 sentences that changed how I think about money",
-     "my tiny gratitude reset when everything feels lacking"
+     "my tiny gratitude reset when everything feels lacking",
+     "5 small things I'm grateful for that cost nothing"
     ],
     "question": [
      "which one are you grateful for today?",
@@ -558,6 +590,26 @@
     [
      "my life is so boring",
      "small moments are part of a good life"
+    ],
+    [
+     "nothing good happened today",
+     "I can name one good moment from today"
+    ],
+    [
+     "other people have it better",
+     "my life doesn't need to look like theirs to be good"
+    ],
+    [
+     "i'll enjoy it later",
+     "I can enjoy this moment while it's here"
+    ],
+    [
+     "i don't have time to slow down",
+     "I can take one minute to notice what I have"
+    ],
+    [
+     "i should want more",
+     "I'm allowed to love what I already have"
     ]
    ]
   },
@@ -577,11 +629,13 @@
     ],
     "pain": [
      "stop chasing people who make you guess",
-     "stop apologizing for having needs"
+     "stop apologizing for having needs",
+     "stop shrinking yourself to be easier to love"
     ],
     "curiosity": [
      "5 things I wish I told myself before my last relationship",
-     "what secure people tell themselves in love"
+     "what secure people tell themselves in love",
+     "5 things I tell myself when I feel unloved"
     ],
     "question": [
      "which one would you send to your person?",
@@ -654,11 +708,13 @@
     ],
     "pain": [
      "stop measuring your worth by your productivity",
-     "stop answering emails at midnight"
+     "stop answering emails at midnight",
+     "stop feeling guilty for logging off on time"
     ],
     "curiosity": [
      "5 things I tell myself on a hard work day",
-     "what I say to myself before a big presentation"
+     "what I say to myself before a big presentation",
+     "5 sentences that help me stop work stress at home"
     ],
     "question": [
      "which one are you taking into monday?",
@@ -686,6 +742,22 @@
     [
      "i'm so behind",
      "I'll do the next thing, then the next"
+    ],
+    [
+     "i'm not doing enough",
+     "I'm doing my best with what I have today"
+    ],
+    [
+     "if i rest, i'll fall behind",
+     "rest helps me do better work"
+    ],
+    [
+     "my boss thinks i'm useless",
+     "one comment doesn't define my value at work"
+    ],
+    [
+     "i have to say yes to everything",
+     "I can say no and still be good at my job"
     ]
    ]
   }
