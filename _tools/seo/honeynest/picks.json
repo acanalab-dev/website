@@ -569,5 +569,22 @@
       "contextual: split-expenses guide (common mistakes)",
       "related: earns-more, split-expenses, moving-in checklist guides"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "keyword": "talking about debt with your partner",
+    "slug": "talking-about-debt-with-your-partner",
+    "source": "backlog (Jurica OK 2026-11-16; no Search Console rows for /honeynest/ yet)",
+    "gsc": {
+      "impressions": 0,
+      "clicks": 0,
+      "position": null,
+      "note": "Search Console pull for /honeynest/ on 2026-12-14 returned no rows yet"
+    },
+    "links_from": [
+      "/honeynest/guides/ (hub)",
+      "contextual: talk-about-money guide (common mistakes)",
+      "related: talk-about-money, check-in, emergency fund guides"
+    ]
   }
 ]

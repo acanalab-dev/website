@@ -393,6 +393,7 @@
   "app_text": "HoneyNest gives your money talks real numbers to look at: you both log shared expenses from your own iPhones and note who paid. It shows each partner's total, percentage and the difference, with Home, Lifestyle and Personal kept apart, and on supported iPhones it can give a short on-device read on your spending. It's free; Premium adds your complete expense history.",
   "published": "2026-10-29",
   "related": [
+   "talking-about-debt-with-your-partner",
    "who-pays-on-dates",
    "monthly-money-check-in-for-couples",
    "saving-for-a-goal-as-a-couple",
@@ -870,6 +871,7 @@
   "app_text": "HoneyNest helps you see the essential shared costs that set your target: log rent, bills and groceries from either of your iPhones, and the summary screen shows Home and Lifestyle together for the period you pick. Add your monthly fund transfer as a recurring cost you approve, edit or skip each month, and note who paid an emergency cost. It splits shared costs 50/50. It's free; Premium adds your complete expense history.",
   "published": "2026-11-11",
   "related": [
+   "talking-about-debt-with-your-partner",
    "budgeting-for-a-new-baby-as-a-couple",
    "splitting-costs-during-parental-leave",
    "splitting-pet-costs-as-a-couple",
@@ -996,6 +998,7 @@
   "app_text": "HoneyNest makes the prep take a minute: you both log shared costs from your own iPhones, and it shows who paid, each partner's total, percentage and the difference for the month. The summary screen shows Home and Lifestyle together, and on supported iPhones on-device AI insights point out where your money went. It splits shared costs 50/50. It's free; Premium adds your complete expense history, handy for yearly reviews.",
   "published": "2026-11-14",
   "related": [
+   "talking-about-debt-with-your-partner",
    "how-to-talk-about-money-with-your-partner",
    "how-to-settle-up-who-owes-what",
    "saving-for-a-goal-as-a-couple"
@@ -1388,6 +1391,47 @@
    [
     "Does this guide cover child support?",
     "No. Money paid between former partners depends on your country and your own agreement. For your budget, look at what's left for each parent to cover after it."
+   ]
+  ],
+  "image_size": [
+   600,
+   1298
+  ]
+ },
+ {
+  "slug": "talking-about-debt-with-your-partner",
+  "ct": "talk-about-debt",
+  "keyword": "talking about debt with your partner",
+  "title": "Talking About Debt With Your Partner: A Calm, Practical Guide",
+  "h1": "Talking about debt with your partner",
+  "description": "How to talk about debt with your partner: prepare a simple list, have a calm conversation, decide what's shared and what stays personal, and keep it open, with a worked example.",
+  "lead": "Debt is hard to bring up, but it affects your shared plans either way. Here's how to prepare, have a calm conversation, decide what's shared and what stays personal, and keep it open, with a worked example.",
+  "card": "Prepare, share the numbers, and decide what's shared.",
+  "image": "img/01-share.jpg",
+  "image_alt": "HoneyNest showing shared expenses between partners",
+  "app_text": "HoneyNest doesn't track debts or balances, but it helps with the everyday side. Either of you logs shared costs from your own iPhone and notes who paid, and it shows each partner's total, percentage and the difference, so you both see the same numbers. Recurring costs like a loan payment you share come back each month for you to approve, edit or skip, and personal expenses stay private on your own phone. Its split setting is 50/50. It's free; Premium adds your complete expense history.",
+  "published": "2026-12-14",
+  "related": [
+   "how-to-talk-about-money-with-your-partner",
+   "monthly-money-check-in-for-couples",
+   "couples-emergency-fund"
+  ],
+  "faq": [
+   [
+    "How do I tell my partner about my debt?",
+    "Write a simple list first: what you owe, how much is left and the monthly payment. Pick a calm moment, share the facts, and ask your partner to share theirs too."
+   ],
+   [
+    "Should couples share each other's debts?",
+    "There's no single rule. Many keep debts from before the relationship personal and split only debts they took on together. Others pay debts from a joint budget once they combine finances."
+   ],
+   [
+    "Does debt change how we split shared costs?",
+    "It can. If one partner's payments leave them very little, some couples split shared costs by income so both still have money of their own."
+   ],
+   [
+    "What if the debt feels overwhelming?",
+    "Many countries have free, independent debt advice services. Talking to one can help you understand your options."
    ]
   ],
   "image_size": [
