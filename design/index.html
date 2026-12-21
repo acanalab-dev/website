@@ -231,12 +231,40 @@ details.dev pre { background: var(--field); border: 1px solid var(--line); borde
 /* Today (matches the app on iOS 26: glass buttons, floating tab bar) */
 .glassbtn { position: absolute; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; background: rgba(255,255,255,.75); border: .5px solid rgba(0,0,0,.08); box-shadow: 0 2px 10px rgba(0,0,0,.08); color: var(--ios-label); }
 .ios-dark .glassbtn { background: rgba(58,58,60,.75); border-color: rgba(255,255,255,.1); }
-.today { background: var(--ios-grouped); height: 100%; position: relative; }
-/* Soft echo of the card colors behind the whole screen, like the app */
-.today::before { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, var(--card1), var(--card2)); opacity: .3; pointer-events: none; }
-.ios-dark .today::before { opacity: .32; filter: brightness(.55); }
+/* Today, new design: the picked photo style fills the whole screen, no card.
+   Light preview shows Pink clouds, dark preview shows Lavender sunset, like the app. */
+.today { height: 100%; position: relative; --t-text: #5a3550; background: #f3e6ea url(img/today-pink-clouds.webp) center / cover no-repeat; }
+.ios-dark .today { --t-text: #fff; background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url(img/today-lavender-sunset.webp); background-color: #2a1d2c; color: #fff; --ios-secondary: rgba(255,255,255,.65); }
 .today > * { position: relative; z-index: 1; }
-.today > .glassbtn, .today > .head, .today > .stack, .today > .tabbar { position: absolute; }
+.today > .glassbtn, .today > .head, .today > .aff, .today > .tabbar { position: absolute; }
+.today .glassbtn { background: rgba(255,255,255,.55); border-color: rgba(255,255,255,.6); box-shadow: 0 2px 10px rgba(90,53,80,.12); backdrop-filter: blur(10px); }
+.ios-dark .today .glassbtn { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.22); color: #fff; box-shadow: none; }
+.today .gear { left: 15px; top: 58px; }
+.today .brush { right: 15px; top: 58px; }
+.today .head { display: flex; justify-content: space-between; align-items: center; padding: 0 16px 0 16px; position: absolute; top: 120px; left: 0; right: 0; }
+.today h3 { font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif; font-size: 28px; font-weight: 700; margin: 0; line-height: 1.1; }
+.today .date { font-size: 14px; font-weight: 500; color: var(--ios-secondary); margin-top: 4px; }
+.streak { display: flex; align-items: center; gap: 6px; height: 44px; padding: 0 16px 0 14px; border-radius: 99px; background: rgba(255,255,255,.55); border: .5px solid rgba(255,255,255,.6); backdrop-filter: blur(10px); }
+.ios-dark .streak { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.22); }
+.streak .flame { width: 20px; height: 20px; }
+.streak .flame use { fill: url(#flameGrad); }
+.streak b { font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif; font-size: 20px; font-weight: 700; }
+.today .aff { left: 34px; right: 34px; top: 330px; display: flex; flex-direction: column; align-items: center; text-align: center; color: var(--t-text); }
+.today .aff .txt { font-family: ui-serif, "New York", Georgia, serif; font-style: italic; font-weight: 600; font-size: 30px; line-height: 1.25; text-wrap: balance; }
+.ios-dark .today .aff .txt { font-style: normal; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.today .aff .badge { margin-top: 26px; font-size: 14px; font-weight: 500; opacity: .7; display: flex; gap: 6px; align-items: center; max-width: 240px; }
+.today .aff .badge .bt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.today .aff .acts { margin-top: 34px; display: flex; gap: 46px; font-size: 26px; }
+.today .aff .acts svg { width: 26px; height: 26px; }
+.today .aff .acts .share { opacity: .75; }
+.today .aff .acts .fav { color: #ff2d55; }
+.today .tabbar { background: rgba(255,255,255,.6); border-color: rgba(255,255,255,.7); backdrop-filter: blur(12px); }
+.ios-dark .today .tabbar { background: rgba(30,22,30,.55); border-color: rgba(255,255,255,.18); color: #fff; }
+.ios-dark .today .tabbar div { color: #fff; }
+.today .tabbar div.on { background: rgba(0,0,0,.08); }
+.ios-dark .today .tabbar div.on { background: rgba(0,0,0,.35); }
+
+.tabbar { position: absolute; }
 .today .gear { left: 15px; top: 58px; }
 .today .brush { right: 15px; top: 58px; }
 .today .head { display: flex; justify-content: space-between; align-items: center; padding: 0 16px 0 16px; position: absolute; top: 120px; left: 0; right: 0; }
@@ -653,15 +681,12 @@ details.dev pre { background: var(--field); border: 1px solid var(--line); borde
           <div class="glassbtn brush" title="Card style"><svg class="sym"><use href="#i-paintbrush"/></svg></div>
           <div class="head">
             <div><h3>Good morning</h3><div class="date" id="todayDate"></div></div>
-            <div class="streak"><svg class="sym flame"><use href="#i-flame.fill"/></svg><div class="num"><b>3</b><span>days</span></div></div>
+            <div class="streak"><svg class="sym flame"><use href="#i-flame.fill"/></svg><b>3</b></div>
           </div>
-          <div class="stack">
-            <div class="card front">
-              <div class="txt" data-bind="sample"></div>
-              <div class="badge"><svg class="sym"><use data-cat-icon href="#i-sparkles"/></svg><span class="bt" data-bind="categoryName"></span></div>
-              <div class="act l"><svg class="sym"><use href="#i-share"/></svg></div>
-              <div class="act r"><svg class="sym"><use href="#i-heart"/></svg></div>
-            </div>
+          <div class="aff">
+            <div class="txt" data-bind="sample"></div>
+            <div class="badge"><svg class="sym"><use data-cat-icon href="#i-sparkles"/></svg><span class="bt" data-bind="categoryName"></span></div>
+            <div class="acts"><svg class="sym share"><use href="#i-share"/></svg><svg class="sym fav"><use href="#i-heart.fill"/></svg></div>
           </div>
           <div class="tabbar">
             <div class="on"><svg><use href="#i-rectangle.stack.fill"/></svg>Today</div>
