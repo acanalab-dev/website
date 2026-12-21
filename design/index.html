@@ -88,6 +88,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .controls { border-right: 1px solid var(--line); background: var(--panel); padding: 8px 20px 40px; overflow-y: auto; max-height: calc(100vh - 66px); position: sticky; top: 0; }
 .previews { padding: 28px; background: var(--stage); }
 .phones { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; }
+.sketch-note { margin: 0 auto 24px; padding: 0 16px; max-width: 640px; text-wrap: balance; text-align: center; font-size: 13.5px; color: var(--muted); }
 
 /* ---------- Controls ---------- */
 .group { border-bottom: 1px solid var(--line); padding: 18px 0; }
@@ -612,6 +613,7 @@ details.dev pre { background: var(--field); border: 1px solid var(--line); borde
 
   <!-- ======================= Previews ======================= -->
   <section class="previews" aria-label="Live preview">
+    <p class="sketch-note">These previews are rough sketches to help you choose. Your finished app will look a little different.</p>
     <div class="phones ios-light" id="phones">
 
       <!-- App Store search result -->
