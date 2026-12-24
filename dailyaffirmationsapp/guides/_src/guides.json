@@ -156,7 +156,7 @@
     "app_text": "Confidence is one of the free categories in Daily Affirmations. Get a fresh set every day, save the ones that feel true as favorites, and watch your streak grow as the habit builds.",
     "published": "2026-10-23",
     "related": [
-      "affirmations-for-students",
+      "affirmations-for-courage",
       "affirmations-for-women",
       "affirmations-for-self-esteem"
     ],
@@ -715,7 +715,7 @@
     "published": "2026-11-19",
     "related": [
       "i-am-affirmations",
-      "affirmations-for-women",
+      "affirmations-for-courage",
       "self-love-affirmations"
     ],
     "faq": [
@@ -835,7 +835,7 @@
     "app_text": "Motivation is a free category in Daily Affirmations, with a fresh set every morning, a streak to keep you going and one gentle reminder at the time you choose. Premium adds Focus and Career, up to 30 affirmations a day, and Home Screen widgets.",
     "published": "2026-11-30",
     "related": [
-      "affirmations-for-focus",
+      "affirmations-for-courage",
       "affirmations-for-new-beginnings",
       "affirmations-for-success"
     ],
@@ -1100,6 +1100,46 @@
       [
         "What if I never feel at peace?",
         "Start with small moments of calm rather than a big goal. If restlessness or worry affects your sleep and daily life most days, talk to a doctor or therapist."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-courage",
+    "keyword": "affirmations for courage",
+    "title": "Affirmations for Courage: 50 Phrases to Feel the Fear and Act",
+    "h1": "Affirmations for courage: 50 phrases to feel the fear and act",
+    "description": "50 affirmations for courage: for facing fear, speaking up, taking risks, hard conversations and being yourself, plus a simple fear ladder to build courage step by step.",
+    "lead": "Courage isn't the absence of fear, it's taking the next step anyway. These 50 affirmations for courage help you face fear, speak up, take risks, handle hard conversations and be yourself, plus a fear ladder to practise with.",
+    "card": "50 phrases for facing fear, speaking up, taking risks and being yourself.",
+    "image": "img/v2-01-you-got-this.jpg",
+    "image_alt": "A \"You got this\" affirmation in the Daily Affirmations app",
+    "app_text": "Confidence and Motivation are free categories in Daily Affirmations, so a fresh set of brave words arrives every morning. Resilience is part of Premium, which also adds up to 30 affirmations a day and Home Screen widgets to keep one in sight before the big moment.",
+    "published": "2026-12-24",
+    "related": [
+      "affirmations-for-confidence",
+      "affirmations-for-self-esteem",
+      "affirmations-for-motivation"
+    ],
+    "faq": [
+      [
+        "What is a good affirmation for courage?",
+        "A short, believable phrase you can say right before acting, like \"I can feel afraid and move forward anyway\" or \"I only need enough courage for the next step\"."
+      ],
+      [
+        "Can affirmations make you braver?",
+        "They can help you act despite fear by giving you a steady thought to hold on to. Courage grows most when you pair the words with small brave actions."
+      ],
+      [
+        "When should I use courage affirmations?",
+        "Every day to make them familiar, and right before a scary moment, like a hard conversation, a presentation or trying something new."
+      ],
+      [
+        "What is the difference between courage and confidence?",
+        "Confidence is believing you can do something. Courage is doing it while you're still unsure. Courage often comes first, and confidence grows from it."
+      ],
+      [
+        "What if fear stops me from doing everyday things?",
+        "If fear or anxiety regularly stops you from daily activities, talk to a doctor or therapist. Getting support is a brave step too."
       ]
     ]
   }
