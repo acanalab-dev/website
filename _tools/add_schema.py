@@ -46,7 +46,7 @@ inject("index.html", [
      "audience": {"@type": "Audience", "audienceType": "Content creators, influencers, coaches"},
      "offers": [
          {"@type": "Offer", "name": "Pay once", "price": "2999", "priceCurrency": "USD",
-          "description": "One-time fee; the creator keeps 100% of sales. $1,999 in January for the first 5 creators, then $2,999. Includes the app, the App Store launch and 3 months of fixes; new features and new apps quoted separately. The creator pays Apple's developer account, $99 a year."},
+          "description": "One-time fee; the creator keeps 100% of sales. $1,999 in January for the first 5 creators, then $2,999. Paid only once the app is live on the App Store. Includes the app, the App Store launch and 3 months of fixes; new features and new apps quoted separately. The creator pays Apple's developer account, $99 a year."},
          {"@type": "Offer", "name": "Partner", "price": "0", "priceCurrency": "USD",
           "description": "No setup fee; revenue share on subscription sales. The creator pays Apple's developer account, $99 a year."}]},
     {"@type": "WebPage", "@id": f"{SITE}/#webpage", "url": f"{SITE}/", "name": "Branded Affirmations App for Creators and Influencers",
