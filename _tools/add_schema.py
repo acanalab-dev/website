@@ -38,17 +38,17 @@ inject("index.html", [
     {"@type": "Service", "@id": f"{SITE}/#service", "name": "White-label affirmations app for creators",
      "serviceType": "White-label iPhone app for creators and influencers",
      "description": ("acanalab builds and publishes a fully branded daily affirmations iPhone app for "
-                     "creators and influencers, under the creator's own Apple developer account. Two options: Partner, "
-                     "with no setup fee, where the creator keeps 70% of net subscription sales, paid by Apple monthly; "
-                     "or Pay once, a one-time $4,900 fee, where the creator keeps 100% of sales. "
+                     "creators and influencers, under the creator's own Apple developer account. Two options: Pay once, "
+                     "a one-time fee ($1,999 in January for the first 5 creators, then $2,999), where the creator keeps 100% of sales; "
+                     "or Partner, with no setup fee, where the creator keeps 70% of net subscription sales, paid by Apple monthly. "
                      "A passive income stream that fits wellness, mindset and lifestyle audiences."),
      "provider": {"@id": f"{SITE}/#org"}, "url": f"{SITE}/", "areaServed": "Worldwide",
      "audience": {"@type": "Audience", "audienceType": "Content creators, influencers, coaches"},
      "offers": [
+         {"@type": "Offer", "name": "Pay once", "price": "2999", "priceCurrency": "USD",
+          "description": "One-time fee; the creator keeps 100% of sales. $1,999 in January for the first 5 creators, then $2,999. Includes the app, the App Store launch and 3 months of fixes; new features and new apps quoted separately. The creator pays Apple's developer account, $99 a year."},
          {"@type": "Offer", "name": "Partner", "price": "0", "priceCurrency": "USD",
-          "description": "No setup fee; revenue share on subscription sales. The creator pays Apple's developer account, $99 a year."},
-         {"@type": "Offer", "name": "Pay once", "price": "4900", "priceCurrency": "USD",
-          "description": "One-time fee; the creator keeps 100% of sales. Fixes included for 12 months, new features quoted separately. The creator pays Apple's developer account, $99 a year."}]},
+          "description": "No setup fee; revenue share on subscription sales. The creator pays Apple's developer account, $99 a year."}]},
     {"@type": "WebPage", "@id": f"{SITE}/#webpage", "url": f"{SITE}/", "name": "Branded Affirmations App for Creators and Influencers",
      "about": {"@id": f"{SITE}/#service"}, "publisher": {"@id": f"{SITE}/#org"}},
     {"@type": "FAQPage", "mainEntity": faq},
