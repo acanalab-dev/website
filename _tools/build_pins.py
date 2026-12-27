@@ -94,7 +94,10 @@ APP_LINE = f" Download our iOS app: {APP_STORE}"
 # Pin destination. Pinterest RSS auto-publish skips items whose link is off the claimed domain
 # (pins linking straight to apps.apple.com stopped publishing on 2026-12-09), so pins open the
 # app page, whose App Store badge picks up ct=pinterest from the URL (see store.js).
-PIN_LINK = f"{SITE}/dailyaffirmationsapp/?ct=pinterest&utm_source=pinterest&utm_medium=social&utm_campaign=pins"
+# Since 2026-12-27 each pin links to its own guide again: with every pin on one URL (Dec 13-27)
+# Pinterest showed them less. ?ct=pinterest still tags the guide's App Store badge (store.js).
+def pin_link(slug):
+    return f"{SITE}/dailyaffirmationsapp/guides/{slug}/?ct=pinterest&utm_source=pinterest&utm_medium=social&utm_campaign=pins"
 
 
 def with_app(desc):
@@ -131,11 +134,11 @@ def pins_for(g, index):
     quotes = spread(rest, 2)
     head, _, sub = g["title"].partition(":")
     count = len(items)
-    link = PIN_LINK
+    link = pin_link(slug)
     theme = lambda k: THEMES[(index + k) % len(THEMES)]
     pins = [{
         "id": f"{slug}-list", "slug": slug, "board": board, "kind": "list", "theme": theme(0),
-        "kicker": sub.strip(), "title": head.strip(), "items": listed, "cta": "Get the free app",
+        "kicker": sub.strip(), "title": head.strip(), "items": listed, "cta": f"Read all {count}",
         "pin_title": (f"{head.strip()}: {sub.strip()}" if sub.strip() else head.strip())[:100],
         "description": f"{g['description']} Save this list and read all {count} in the free guide.",
         "link": link,
@@ -291,7 +294,7 @@ def refresh_pins(guides, state, n):
         head, _, sub = g["title"].partition(":")
         head = head.strip()
         count = len(items)
-        link = PIN_LINK
+        link = pin_link(slug)
         kind = kinds[len(out) % len(kinds)]
         short = [t for t in items if t not in used and len(t) <= 46]
         if kind == "list" and len(short) < 5:
@@ -302,7 +305,7 @@ def refresh_pins(guides, state, n):
             off = (count_pins * 3) % len(short)
             listed = spread(short[off:] + short[:off], 5)
             p = {"id": pid, "slug": slug, "board": board, "kind": "list", "theme": THEMES[(i + k) % len(THEMES)],
-                 "kicker": "5 to save for today", "title": head, "items": listed, "cta": "Get the free app",
+                 "kicker": "5 to save for today", "title": head, "items": listed, "cta": f"Read all {count}",
                  "pin_title": f"{head}: {listed[0]}"[:100],
                  "description": (f"{head} to save: {' '.join(listed[:3])} Read all {count} in the free guide.")[:500],
                  "link": link}
@@ -396,10 +399,8 @@ def main():
         now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0, second=0, minute=0, tzinfo=None)
         for n, p in enumerate(order):
             p["publish"] = (now - dt.timedelta(hours=len(order) - n)).isoformat()
-            p["description"] = with_app(re.sub(r" (Find \d+ more .*? in our|Read all \d+ in the) free guide\.$",
-                                               " Find more like this in the free Daily Affirmations app.",
-                                               p["description"]))
-            p["link"] = PIN_LINK
+            p["description"] = with_app(p["description"])
+            p["link"] = pin_link(p["slug"])
             state.append({k: p[k] for k in ("id", "slug", "board", "kind", "publish", "pin_title", "description", "link")}
                          | {k: p[k] for k in ("text", "items") if args.refresh and k in p} | {"via": "rss"})
         write_feeds(state)
