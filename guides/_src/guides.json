@@ -321,7 +321,7 @@
     "h1": "How much does it cost to make an app for your audience?",
     "description": "What an app for your audience really costs: Apple and Google fees, building with an agency, freelancer or no-code builder, hidden costs, and acanalab's Partner and Pay once pricing with a worked example.",
     "lead": "The answer ranges from nothing upfront to tens of thousands of dollars, depending on how you build it. Here's every cost, the ones creators forget, and how our two plans compare.",
-    "answer": "Every iPhone app pays Apple $99 a year for the Developer Program (Google Play is a one-time $25), and the stores keep 15% of subscription sales for most small developers. Building the app is the big variable: a custom app from an agency or freelancer usually costs tens of thousands of dollars plus paid updates, a no-code builder costs a monthly subscription and your own time, and a white-label service can cost nothing upfront. With us, Pay once is a one-time fee ($2,999, or $1,999 until February 28 for our first 5 creators) and you keep 100% of sales; the Partner plan is $0 upfront and we take 30% of net sales.",
+    "answer": "Every iPhone app pays Apple $99 a year for the Developer Program (Google Play is a one-time $25), and the stores keep 15% of subscription sales for most small developers. Building the app is the big variable: a custom app from an agency or freelancer usually costs tens of thousands of dollars plus paid updates, a no-code builder costs a monthly subscription and your own time, and a white-label service can cost nothing upfront. With us, Pay once is a one-time fee ($2,999, or $1,999 until February 28 for the next 5 creators) and you keep 100% of sales; the Partner plan is $0 upfront and we take 30% of net sales.",
     "card": "Store fees, build costs by route, hidden costs and our pricing.",
     "image": "og-image.jpg",
     "image_alt": "A branded daily affirmations app on an iPhone",
@@ -338,7 +338,7 @@
       ],
       [
         "How much does your service cost?",
-        "Partner is $0 upfront, and you keep 70% of net sales. Pay once is a one-time fee, $2,999 ($1,999 until February 28 for our first 5 creators), and you keep 100% of sales. Either way you pay Apple $99 a year."
+        "Partner is $0 upfront, and you keep 70% of net sales. Pay once is a one-time fee, $2,999 ($1,999 until February 28 for the next 5 creators), and you keep 100% of sales. Either way you pay Apple $99 a year."
       ],
       [
         "How much does Apple take from app subscriptions?",
