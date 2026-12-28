@@ -71,6 +71,7 @@ GUIDES = {
     "affirmations-for-letting-go": ("Self Love Affirmations", "Letting go affirmation"),
     "affirmations-for-inner-peace": ("Affirmations for Anxiety and Stress", "Inner peace affirmation"),
     "affirmations-for-courage": ("Confidence and Success Affirmations", "Courage affirmation"),
+    "affirmations-for-moms": ("Self Love Affirmations", "Affirmation for moms"),
 }
 THEMES = ["blush", "brand", "blush"]  # list pins; "night" dropped 2026-12-13 (low saves)
 # From Pinterest analytics 2026-10-14..12-13 (saves per impression by board): Self Love 3.4% and

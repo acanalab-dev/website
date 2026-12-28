@@ -85,7 +85,7 @@
     "published": "2026-10-21",
     "related": [
       "affirmations-for-women",
-      "affirmations-for-self-esteem",
+      "affirmations-for-moms",
       "affirmations-for-depression"
     ],
     "faq": [
@@ -312,7 +312,7 @@
     "app_text": "Daily Affirmations is made for grown-ups, but it's a handy source for parents and teachers. Save the affirmations that suit your family as favorites, share them as cards, and keep a daily habit of your own so your kids see you do it too.",
     "published": "2026-10-27",
     "related": [
-      "affirmations-for-students",
+      "affirmations-for-moms",
       "affirmations-for-sleep",
       "self-love-affirmations"
     ],
@@ -795,7 +795,7 @@
     "published": "2026-11-26",
     "related": [
       "self-love-affirmations",
-      "affirmations-for-confidence",
+      "affirmations-for-moms",
       "affirmations-for-self-esteem"
     ],
     "faq": [
@@ -1140,6 +1140,46 @@
       [
         "What if fear stops me from doing everyday things?",
         "If fear or anxiety regularly stops you from daily activities, talk to a doctor or therapist. Getting support is a brave step too."
+      ]
+    ]
+  },
+  {
+    "slug": "affirmations-for-moms",
+    "keyword": "affirmations for moms",
+    "title": "Affirmations for Moms: 50 Phrases for Hard Days and Mom Guilt",
+    "h1": "Affirmations for moms: 50 phrases for hard days and mom guilt",
+    "description": "50 affirmations for moms: for hard days, letting go of mom guilt, new moms, working moms and remembering who you are, plus a 2-minute routine that fits a busy day.",
+    "lead": "Moms spend all day encouraging everyone else. These 50 affirmations for moms are for you: for hard days, mom guilt, the newborn weeks, working motherhood and remembering who you are, plus a 2-minute routine that fits a busy day.",
+    "card": "50 phrases for hard days, mom guilt, new moms, working moms and you.",
+    "image": "img/v2-04-reminder.jpg",
+    "image_alt": "A daily affirmation reminder from the Daily Affirmations app",
+    "app_text": "Self Love, Rest and Peace are free categories in Daily Affirmations, so a fresh set of kind words is waiting each morning, even if you only get a minute. Set a daily reminder for the quiet moment in your day and save the ones that help as favorites.",
+    "published": "2026-12-28",
+    "related": [
+      "affirmations-for-women",
+      "positive-affirmations-for-kids",
+      "self-love-affirmations"
+    ],
+    "faq": [
+      [
+        "What is a good affirmation for moms?",
+        "Something short and believable you can say in a busy moment, like \"My kids don't need me to be perfect. They need me to be here\" or \"A hard day doesn't make me a bad mother\"."
+      ],
+      [
+        "Can affirmations help with mom guilt?",
+        "They can help you notice guilt and answer it with a kinder, more realistic thought. Pairing them with small changes, like asking for help, makes them more effective."
+      ],
+      [
+        "When should moms say affirmations?",
+        "Attach them to moments that already happen, like before the house wakes up, during routine tasks, after a tough moment and at bedtime."
+      ],
+      [
+        "Are there affirmations for new moms?",
+        "Yes. Phrases like \"There's no single right way to do this\" and \"I don't need to bounce back. I'm allowed to recover\" are written for the first months."
+      ],
+      [
+        "What if I feel low after having a baby?",
+        "If you feel low, anxious or unlike yourself for more than a couple of weeks after birth, talk to your doctor, midwife or health visitor. Postpartum depression and anxiety are common and treatable."
       ]
     ]
   }
